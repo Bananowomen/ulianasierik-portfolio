@@ -115,3 +115,12 @@
 @media(max-width:1200px){.google-story{padding:36px 40px}.gs-layout{grid-template-columns:minmax(0,1fr) 376px;gap:36px}.fa-arrow--google{display:none}}
 @media(max-width:1000px){.gs-layout{grid-template-columns:1fr}.gs-phone{margin-inline:auto}}
 @media(max-width:580px){.google-story{padding:28px 16px 22px}.gs-phone{width:100%;height:auto}}
+
+/* Second pass: paragraph rhythm from spec y (title 1008, texts 1197/1282/1397), arrow fully visible. */
+.google-story{overflow:visible}
+.gs-heading .gs-intro-1{margin-top:79px!important}
+.gs-heading .gs-intro-2{margin-top:23px!important}
+.gs-heading .gs-intro-3{margin-top:56px!important}
+.gs-firm-icon--empty{background:transparent}
+.fa-arrow--google{left:737px;top:81px;width:86px;height:41px;z-index:5;overflow:visible}
+@media(max-width:1000px){.gs-heading .gs-intro-1{margin-top:18px!important}.gs-heading .gs-intro-3{margin-top:18px!important}}

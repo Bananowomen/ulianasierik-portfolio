@@ -30,8 +30,8 @@
   margin-top: 20px;
 }
 .lawvia-outcome li::marker {
-  color: var(--blue-dark);
-  font-weight: 700;
+  color: #5d6b77;
+  font-weight: 400;
 }
 .lawvia-outcome p {
   margin: 6px 0;

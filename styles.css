@@ -220,7 +220,6 @@ body{overflow-x:clip}
 .fa-arrow img{display:block;width:100%;height:auto}
 .letter-wrap{position:relative}
 .gradient-band{position:absolute;left:-236px;top:167px;width:1595px;height:149px;background-color:#e4edf8;border-radius:349px 349px 0 0;overflow:hidden;z-index:0}
-.gradient-band .fa-band-arrow{position:absolute;right:38px;top:50%;width:274px;transform:translateY(-50%);pointer-events:none}
 .letter{position:relative;z-index:1;background:transparent;padding:56px 40px 40px}
 .letter-label{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:1.56px;color:#155bb5}
 .letter-content{max-width:1280px}
@@ -255,3 +254,29 @@ body{overflow-x:clip}
 @media(max-width:1100px){.hero{grid-template-columns:1.15fr 1fr}.hero-copy{padding:80px 0 60px 40px}.hero-arc{width:700px;height:460px;left:-40px}.portrait{width:100%;height:600px}.letter-arrow{display:none}.contact .fa-arrow--contact{display:none}}
 @media(max-width:800px){.site-top{padding-inline:0}.letter-cols{grid-template-columns:1fr}.hero-arc{width:520px;height:340px}.gradient-band{height:110px;top:auto;bottom:0}}
 @media(max-width:580px){.hero-copy{padding:30px 25px 0}.hero-visual .floating-ui.second{display:none}.contact .linkedin-handle + .button{width:100%}.gradient-band{display:none}.letter{padding:28px 18px}.portrait{width:82%;left:14%;height:100%}.hero-arc{width:100%;left:0;height:300px}}
+
+/* === Figma 1:1 second pass (review fixes) === */
+.hero-visual{background:transparent}
+.portrait{top:36px;bottom:auto;left:0;width:638px;height:688px;mask-image:none;-webkit-mask-image:none;background:transparent}
+.hero-arc{left:-71px;top:187px;bottom:auto;width:831px;height:537px}
+.hero-visual .floating-ui{left:-50px;top:41px;width:212px;min-height:165px}
+.hero-visual .floating-ui.second{left:421px;right:auto;top:435px;width:186px;min-height:115px}
+.portrait-note{left:-45px;top:633px;bottom:auto;width:180px;min-height:65px}
+.letter-cols{grid-template-columns:497px 688px}
+.letter-col p{color:#202123;font-weight:500;font-size:16px;line-height:1.8;margin:0}
+.letter-col ul{margin:0;padding-left:20px;color:#202123;font-weight:500;font-size:16px;line-height:1.8}
+#work .section-heading{justify-content:flex-start;gap:84px}
+#work .section-heading>div{max-width:631px}
+.work-intro{flex:0 0 498px;width:498px;padding-top:41px;color:#5d6b77;font-size:15px;line-height:1.8}
+.work-intro p{margin:0;color:#5d6b77}
+.work-intro ul{margin:0;padding-left:18px;color:#5d6b77}
+.contact-grid{grid-template-columns:616px 616px;gap:48px}
+.contact-grid>div:first-child{width:616px;max-width:100%}
+.contact .linkedin-handle + .button{width:616px;max-width:100%;height:52px;min-height:52px}
+.contact-meta{width:616px;max-width:100%}
+.contact-meta dd{white-space:nowrap}
+.contact .fa-arrow--contact{left:578px;top:551px;width:57px}
+@media(max-width:1400px){.contact-grid{grid-template-columns:1fr 1fr}.contact-grid>div:first-child{width:auto}}
+@media(max-width:1100px){.portrait{top:auto;bottom:0;width:100%;height:600px}.hero-arc{top:auto;bottom:0;width:700px;height:460px;left:-40px}.hero-visual .floating-ui{left:-20px}.hero-visual .floating-ui.second{left:auto;right:10px}}
+@media(max-width:800px){#work .section-heading{display:block}.work-intro{width:auto;flex:none;padding-top:17px}.contact-grid{grid-template-columns:1fr}.contact-meta{width:100%}.contact-meta dd{white-space:normal}.letter-cols{grid-template-columns:1fr}.portrait{width:135%;height:70%;left:-25%}.hero-arc{width:520px;height:340px;left:-40px}.hero-visual .floating-ui{left:0;top:12%}.hero-visual .floating-ui.second{left:auto;right:0;top:58%;width:140px}.portrait-note{left:auto;right:12px;top:auto;bottom:25px;width:150px}}
+@media(max-width:580px){.portrait{top:auto;width:82%;left:14%;height:100%}.hero-arc{top:auto;width:100%;left:0;height:300px}.work-intro{width:100%}.portrait-note{right:15px;bottom:12px}}
