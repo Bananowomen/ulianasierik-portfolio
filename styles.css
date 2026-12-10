@@ -283,3 +283,8 @@ body{overflow-x:clip}
 
 /* Figma cutout portrait: transparent background, no blend */
 .portrait{mix-blend-mode:normal}
+
+/* Verification fixes: letter columns must shrink below 1400 (no 1024 overflow),
+   contact CTA keeps the spec 616px against the older 430px rule. */
+@media(max-width:1400px){.letter-cols{grid-template-columns:1fr 1fr}}
+.contact .contact-grid>div:first-child .linkedin-handle + .button{width:616px}
