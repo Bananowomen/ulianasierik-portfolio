@@ -219,3 +219,5 @@
 .hero-visual .floating-ui.second{rotate:5deg}
 .hero-visual .floating-ui::after{display:none}
 .hero-visual .hero-arc{translate:0 0}
+/* Design pass 3: cap chip shadow */
+.hero-visual .floating-ui.floating-chip{box-shadow:0 8px 30px rgba(38,49,59,.08)}

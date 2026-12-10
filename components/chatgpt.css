@@ -293,3 +293,8 @@ main .chatgpt-story.is-animated .cs-device{margin:0;border-radius:30px;box-shado
 /* Second pass: only Konkurent 2 has a mark; thin dividers between firms (#edf0f2, 1px). */
 .chatgpt-story .cs-firm{border-bottom:1px solid #edf0f2}
 .chatgpt-story .cs-firm-mark--empty{background:transparent;box-shadow:none}
+/* Design pass 3: relative columns, lighter phone shadow */
+.chatgpt-story .cs-stage{grid-template-columns:minmax(0,1fr) minmax(0,390px);max-width:1100px}
+.chatgpt-story .cs-device{width:min(390px,100%);box-shadow:0 8px 30px rgba(36,63,92,.08)}
+@media(max-width:1200px){.chatgpt-story .cs-stage{grid-template-columns:minmax(0,1fr) minmax(0,390px)}}
+@media(max-width:1000px){.chatgpt-story .cs-stage{grid-template-columns:minmax(0,1fr)}}

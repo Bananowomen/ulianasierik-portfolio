@@ -288,3 +288,66 @@ body{overflow-x:clip}
    contact CTA keeps the spec 616px against the older 430px rule. */
 @media(max-width:1400px){.letter-cols{grid-template-columns:1fr 1fr}}
 .contact .contact-grid>div:first-child .linkedin-handle + .button{width:616px}
+
+/* === Design pass 3: lighter, narrower, clearer === */
+:root{--shadow:0 8px 30px rgba(38,49,59,.08);--shadow-sm:0 2px 10px rgba(38,49,59,.05);--shadow-md:0 8px 30px rgba(38,49,59,.08);--shadow-lg:0 8px 30px rgba(38,49,59,.08)}
+.shell{width:min(1240px,calc(100% - 64px))}
+.panel{border:1px solid #e6edf3}
+.section{padding:40px 48px}
+.section-space{margin-top:48px}
+.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.hero-copy{padding-left:clamp(28px,5vw,64px)}
+.hero-arc{left:-10%;top:auto;bottom:0;width:112%;max-width:831px;height:74%;max-height:537px}
+.portrait{left:0;top:auto;bottom:0;width:min(638px,96%);height:min(688px,95%)}
+.hero-visual .floating-ui{left:-7%;top:6%;width:212px;height:165px;min-height:0;padding:20px;display:flex;flex-direction:column;align-items:flex-start}
+.hero-visual .floating-ui .floating-top,.hero-visual .floating-ui b,.hero-visual .floating-ui .chip-chart,.hero-visual .floating-ui .floating-tag{margin-left:0}
+.hero-visual .floating-ui .chip-chart{width:100%;height:auto;margin-top:10px}
+.hero-visual .floating-ui .floating-tag{margin-top:auto}
+.hero-visual .floating-ui.second{left:auto;right:4%;top:60%;width:min(186px,42%);height:auto;min-height:0}
+.portrait-note{left:-6%;right:auto;top:auto;bottom:4%;width:min(180px,40%)}
+.fa-arrow--work{left:52%}
+.fa-arrow--result{right:3%}
+.letter-wrap .gradient-band{left:0;width:100%;top:auto;bottom:0;height:38%}
+.letter-cols,.letter-steps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.letter-step{background:#fff;border:1px solid #e0eaf3;border-radius:18px;padding:24px;box-shadow:0 8px 30px rgba(38,49,59,.06)}
+.letter-step-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.letter-step-num{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:var(--blue-dark);color:#fff;font:800 15px var(--display)}
+.letter-step h3{font-size:20px}
+.letter-step p{color:#26313b;margin:0}
+.letter-step p+p{margin-top:12px}
+.letter-qs{display:grid;gap:10px;margin-top:16px}
+.letter-qs .letter-q{margin:0}
+.letter-qs p+p{margin-top:0}
+.letter-q{display:flex;gap:10px;align-items:flex-start;background:var(--blue-soft);border-radius:14px;padding:12px 14px;font-weight:700;color:#26313b}
+.letter-q span{display:grid;place-items:center;width:22px;height:22px;flex:none;border-radius:50%;background:#fff;color:var(--blue-dark);font:800 13px var(--display)}
+.letter-step .letter-q{margin-top:16px}
+.letter-outcome{margin-top:24px;font:800 clamp(20px,2vw,26px)/1.35 var(--display);letter-spacing:-.03em;color:var(--blue-dark)}
+.services .service-grid{gap:24px}
+.services .service-row{border:1px solid #dbe6f2;border-radius:18px;box-shadow:0 8px 30px rgba(38,49,59,.05);transition:transform .2s,box-shadow .2s}
+.services .service-row:hover{transform:translateY(-4px);box-shadow:0 8px 30px rgba(21,91,181,.12)}
+.service-head{padding:28px 28px 0;gap:18px}
+.services .service-row .number{min-width:0;padding:0;background:none;border-radius:0;font:800 44px/1 var(--display);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px var(--blue-dark)}
+.services .service-row h3{font-size:24px;padding-top:6px}
+.service-body{padding:16px 28px 28px}
+.service-body p,.services .service-row p{color:#26313b}
+.services .service-row .deliverable{margin-top:auto;padding:18px 28px;background:var(--blue-dark);color:#fff;border:none;font-size:15px}
+.services .service-row .deliverable::before{content:'✓';display:inline-grid;place-items:center;width:22px;height:22px;margin-right:10px;border-radius:50%;background:#fff;color:var(--blue-dark);font-weight:800;vertical-align:-5px}
+.work-intro{flex:1 1 36%;width:auto;max-width:460px}
+.work-quote-lead{color:#5d6b77}
+.work-quote{margin:14px 0 0;font:italic 700 clamp(20px,1.8vw,25px)/1.45 var(--display);letter-spacing:-.02em;color:var(--blue-dark)}
+.case-blocks{display:grid;gap:18px}
+.case-block h4{font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--blue-dark);margin-bottom:6px}
+.case-block p{color:#26313b}
+#method .section-lede{max-width:none;width:100%}
+.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.contact-grid>div:first-child{width:auto}
+.contact .linkedin-handle a{color:var(--blue-dark);font-weight:700;text-underline-offset:3px}
+.contact .linkedin-handle + .button,.contact .contact-grid>div:first-child .linkedin-handle + .button{width:100%;max-width:100%}
+.contact-meta{width:100%;max-width:100%}
+.contact .fa-arrow--contact{left:auto;right:47%}
+.floating-ui.floating-chip,.button-primary,.button-secondary,.services .button-secondary{box-shadow:0 8px 30px rgba(38,49,59,.08)}
+.button-primary:hover,.button-secondary:hover,.services .button-secondary:hover{box-shadow:0 8px 30px rgba(21,91,181,.08)}
+@media(max-width:1400px){.letter-cols,.letter-steps{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:1100px){.hero-arc{left:-6%;width:105%;height:64%}.portrait{width:100%;height:min(600px,92%)}.hero-visual .floating-ui{left:0}.hero-visual .floating-ui.second{left:auto;right:2%}.portrait-note{left:auto}}
+@media(max-width:800px){.section{padding:28px 24px}.letter-steps{grid-template-columns:1fr}.contact .fa-arrow--contact{display:none}.services .service-row .number{font-size:38px}}
+@media(max-width:580px){.shell{width:calc(100% - 24px)}.section{padding:22px 18px}.hero-visual .floating-ui{width:172px;height:auto;padding:16px}.service-head{padding:20px 20px 0}.service-body{padding:14px 20px 20px}.services .service-row .deliverable{padding:16px 20px}}
