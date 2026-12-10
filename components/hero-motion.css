@@ -213,3 +213,9 @@
   .hero-visual .floating-ui::after { display: none; }
   .hero-visual .portrait-aura { translate: 0px 0px; }
 }
+/* Figma 1:1: cards rest at the drawn positions, no float or sheen. */
+.hero-visual .floating-ui{animation:none!important;translate:0 0;scale:1;opacity:1}
+.hero-visual .floating-ui:not(.second){rotate:-5deg}
+.hero-visual .floating-ui.second{rotate:5deg}
+.hero-visual .floating-ui::after{display:none}
+.hero-visual .hero-arc{translate:0 0}

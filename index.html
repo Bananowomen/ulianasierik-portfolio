@@ -21,12 +21,9 @@
 <link rel="stylesheet" href="components/lawvia-outcome.css">
 <link rel="stylesheet" href="components/hero-motion.css">
 <link rel="stylesheet" href="components/site-motion.css">
-<link rel="stylesheet" href="components/figma-accents.css">
 <noscript><style>.brief-form,.menu-toggle{display:none} @media(max-width:580px){.site-top .nav{display:flex;position:static;gap:12px;padding:0;box-shadow:none}}</style></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Uliana Sierik", "jobTitle": "Špecialistka na SEO a vyhľadávanie s AI", "url": "https://ulianasierik.com/", "sameAs": ["https://www.linkedin.com/in/uliana-sierik/"], "description": "Pomáham firmám dostať zákazníka od otázky v Googli alebo v ChatGPT k službe, ktorú si u nich môže objednať. Pozrite si príklady mojej práce.", "knowsAbout": ["Technické SEO", "Architektúra obsahu", "Štruktúrované dáta", "Viditeľnosť vo vyhľadávaní s AI"], "knowsLanguage": ["en", "ru", "uk", "sk"]}</script>
 <script src="script.js" defer></script>
-<script src="components/google.js" defer></script>
-<script src="components/chatgpt.js" defer></script>
 <script src="components/hero-motion.js" defer></script>
 <script src="components/site-motion.js" defer></script>
 </head>
@@ -68,7 +65,6 @@
 <header class="site-top shell" id="top">
  <a class="brand" href="#top" aria-label="Uliana Sierik — domov">uliana<span>.</span></a>
  <nav class="nav" id="navigation" aria-label="Hlavná navigácia"><a href="#how-it-works">Ako to funguje</a><a href="#work">Projekty</a><a href="#contact">Ozvite sa</a></nav>
- <span class="site-status"><span class="site-status-dot" aria-hidden="true"></span>Dostupná pre nové projekty</span>
  <a class="button button-primary" href="#contact" >Kontaktovať ma<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
  <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
 </header>
@@ -82,16 +78,12 @@
    
   </div>
   <div class="hero-visual">
-   <div class="portrait-aura" aria-hidden="true"></div>
+   <div class="hero-arc" aria-hidden="true"></div>
    <img class="portrait" src="assets/portrait.jpg" alt="Uliana Sierik" width="800" height="800" fetchpriority="high">
-   <div class="floating-ui floating-chip" aria-hidden="true"><div class="floating-top"><span class="g-icon">G</span><span>Google · SEO</span></div><b>Nájdu vás v Googli.</b><svg class="chip-chart" viewBox="0 0 120 30" fill="none" aria-hidden="true"><path d="M2 26 L22 21 L42 23 L62 15 L82 11 L100 7 L118 3" stroke="#1a65d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="118" cy="3" r="3" fill="#1a65d6"/><path d="M98 2h20v20" stroke="#1a65d6" stroke-width="2.5" stroke-linecap="round"/></svg><span class="floating-tag">Technické SEO ↑</span></div>
+   <div class="floating-ui floating-chip" aria-hidden="true"><div class="floating-top"><span class="g-icon">G</span><span>Google · SEO</span></div><b>Nájdu vás v Googli.</b><svg class="chip-chart" viewBox="0 0 164 54" fill="none" aria-hidden="true"><path d="M3 47 L30 38 L57 41 L85 27 L112 20 L137 12 L161 5" stroke="#1a65d6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="161" cy="5" r="3" fill="#1a65d6"/><path d="M135 3h26v26" stroke="#1a65d6" stroke-width="2.2" stroke-linecap="round"/></svg><span class="floating-tag">Technické SEO ↑</span></div>
    <div class="floating-ui second floating-chip" aria-hidden="true"><div class="floating-top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z" stroke="#1a65d6" stroke-width="1.6"/></svg><span>Vyhľadávanie s AI</span></div><b>Vaša firma v odpovedi.</b><div class="floating-line"></div><div class="floating-line short"></div></div>
    <div class="portrait-note">Uliana Sierik / SEO a obsah webu</div>
-<span class="hero-mark hero-mark-search" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#e0e7ec"/><circle cx="21" cy="21" r="9" stroke="#1a65d6" stroke-width="2.6"/><path d="m28.5 28.5 7 7" stroke="#1a65d6" stroke-width="2.6" stroke-linecap="round"/><path d="M15.5 24.5 19 21l2.8 2.8L27 17" stroke="#087a51" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22.5 16.8H27v4.5" stroke="#087a51" stroke-width="2.2" stroke-linecap="round"/></svg></span>
-<span class="hero-mark hero-mark-chat" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M8 6h32a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H22l-9 8v-8H8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6Z" fill="#fff" stroke="#e0e7ec"/><path d="M24 11c.9 5 3 7.1 8 8-5 .9-7.1 3-8 8-.9-5-3-7.1-8-8 5-.9 7.1-3 8-8Z" fill="#1a65d6"/><circle cx="14" cy="29" r="1.8" fill="#1a65d6"/><circle cx="34" cy="29" r="1.8" fill="#1a65d6"/></svg></span>
-<span class="hero-mark hero-mark-spark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="hero-spark-blue" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#cdefff"/><stop offset="1" stop-color="#1a65d6"/></linearGradient></defs><path d="M12 1c1.2 6.8 4.2 9.8 11 11-6.8 1.2-9.8 4.2-11 11C10.8 16.2 7.8 13.2 1 12 7.8 10.8 10.8 7.8 12 1Z" fill="url(#hero-spark-blue)"/><path d="M12 5.5c.7 3.4 2.1 4.8 5.5 5.5-3.4.7-4.8 2.1-5.5 5.5-.7-3.4-2.1-4.8-5.5-5.5C9.9 10.3 11.3 8.9 12 5.5Z" fill="white" opacity=".55"/></svg></span>
-
-  </div>
+</div>
  </section>
  <div class="hero-next"><a href="#how-it-works" aria-label="Ako to funguje"><svg width="26" height="32" viewBox="0 0 26 32" fill="none" aria-hidden="true"><path d="M13 3v24M5 19l8 8 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 
@@ -108,18 +100,9 @@
         <p class="gs-intro">Vyberie si kanceláriu z Prehľadu AI a kontakt si nájde rovno pri nej. Vašu prvú pozíciu si nemusí ani všimnúť. Rozhodnutie padne nad bežnými odkazmi — a návšteva, ktorá mohla prísť k vám, pokračuje ku konkurencii.</p>
 
       </header>
-      <p class="gs-static-outcome">Ukážka: tri konkurenčné firmy v odpovedi AI. Váš web je prvý medzi bežnými odkazmi, no v odpovedi chýba.</p>
-      <div class="gs-playback">
-        <div class="gs-progress" aria-hidden="true"><span class="gs-progress-fill"></span></div>
-        <p class="gs-mobile-focus" aria-hidden="true"></p>
-        <div class="gs-toolbar"><div class="gs-controls"><button type="button" class="gs-btn gs-btn-toggle" data-gs-toggle>Pozastaviť</button><button type="button" class="gs-btn" data-gs-replay>Prehrať znova</button></div></div>
-      </div>
     </div>
     <div class="gs-visual">
       <div class="gs-stage">
-        <div class="gs-callout gs-callout-ai" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>AI odporúča<br>konkurenciu.</span></div>
-        <div class="gs-callout gs-callout-web" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Váš web.<br>Prvý odkaz.</span></div>
-        <div class="gs-callout gs-callout-here" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tu riešia<br>zmluvy.</span></div>
         <div class="gs-phone" role="img" aria-label="Mobilné vyhľadávanie Google na dopyt právnik pre firmy na Slovensku. Prehľad AI menuje troch konkurentov nad prvým organickým výsledkom, ktorým je Vaša firma.">
           <div class="gs-status" aria-hidden="true">
             <span class="gs-time">9:41</span>
@@ -158,7 +141,7 @@
                       <svg class="gs-firm-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#ag-mark-a"/></svg>
                       <div class="gs-firm-content"><h4>Konkurent 1</h4><p>Zakladanie firiem</p></div>
                     </article>
-                    <article class="gs-competitor gs-competitor-b"><span class="gs-pointer" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 3l13 9-7 1.5L9 20 6 3Z" fill="#202124" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="gs-ripple"></span></span>
+                    <article class="gs-competitor gs-competitor-b">
                       
                       <svg class="gs-firm-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#ag-mark-b"/></svg>
                       <div class="gs-firm-content"><h4>Konkurent 2</h4><p>Obchodné zmluvy</p></div>
@@ -170,7 +153,6 @@
                     </article>
                   </div>
                 </div>
-                <div class="gs-show-more" aria-hidden="true"><span>Zobraziť viac</span><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
               </div>
               <article class="gs-organic">
                 
@@ -196,46 +178,29 @@
       <p class="cs-explainer">Stačí sa opýtať, ako sa s ňou spojí. Má e-mail na vášho konkurenta. Na vašom webe po tomto výbere neostane ani návšteva.</p>
       <p class="cs-explainer">Rozhodujúci krok sa teda odohrá priamo v rozhovore. Kancelária, ktorú ChatGPT nespomenie, pre neho v tej chvíli neexistuje — ani keď ju Google radí na prvé miesto.</p>
       <span class="fa-arrow fa-arrow--chat" aria-hidden="true"><img src="assets/arrows/arrow-chat.svg" alt="" width="158" height="142"></span>
-      <div class="cs-playback">
-        <div class="cs-progress" aria-hidden="true"><span class="cs-progress-fill"></span></div>
-        <div class="cs-phase-note" aria-hidden="true">
-          <p data-phase-text="question">Zákazník chce právnika pre svoju firmu.</p>
-          <p data-phase-text="offer">V odpovedi sa objavujú mená kancelárií.</p>
-          <p data-phase-text="choose">Vyberie si jednu a pýta sa na kontakt.</p>
-          <p data-phase-text="web">ChatGPT mu dá kontakt na konkurenta.</p>
-          <p data-phase-text="intent">Má e-mail na kanceláriu, ktorá rieši zmluvy.</p>
-        </div>
-        <div class="cs-toolbar"><div class="cs-controls"><button type="button" class="cs-btn cs-pause" aria-pressed="false">Pozastaviť</button><button type="button" class="cs-btn cs-replay">Prehrať znova</button></div></div>
-      </div>
     </div>
     <div class="cs-phone-stack">
     <div class="cs-device-column">
-      <div class="cs-explain-arrow" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="cs-callout-text">Kontrola zmlúv.</span></div>
       <div class="cs-device" aria-label="Konverzácia v ChatGPT, ktorá odporúča tri konkurenčné právne kancelárie">
         <div class="cs-status" aria-hidden="true"><span>9:41</span><div class="cs-status-icons"><svg viewBox="0 0 20 14"><path d="M2 11v-2m5 2V6m5 5V3m5 8V1" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><svg viewBox="0 0 20 14"><path d="M2 4c4-4 12-4 16 0M5 7c3-3 7-3 10 0M8 10c1-1 3-1 4 0" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="10" cy="12" r="1" fill="currentColor"/></svg><svg viewBox="0 0 27 14"><rect x="1" y="1" width="22" height="12" rx="3" stroke="currentColor" fill="none" stroke-width="1.2"/><rect x="3" y="3" width="18" height="8" rx="1.5" fill="currentColor"/><path d="M25 5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div></div>
-        <div class="cs-app-header"><svg class="cs-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>ChatGPT <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><svg class="cs-compose-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M14 4l3-3 6 6-3 3M10 14l10-10M10 14l-1 4 4-1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="cs-app-header"><svg class="cs-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>ChatGPT <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><img class="cs-share-icon" src="assets/arrows/icon-share.svg" alt="" width="20" height="20" aria-hidden="true"></div>
         <div class="cs-conversation">
           <div class="cs-user-message">Viete mi odporučiť právnika pre firmy na Slovensku?</div>
-          <div class="cs-thinking" aria-hidden="true">
-            <span class="cs-thinking-label">Premýšľa</span>
-            <span class="cs-thinking-dots"><i></i><i></i><i></i></span>
-            <span class="cs-thinking-bar"><i></i></span>
-          </div>
           <div class="cs-assistant-message">
             <p class="cs-answer-intro" data-cs-stream="intro">Tu sú tri kancelárie na zváženie:</p>
             <div class="cs-firm cs-firm-one">
               <div class="cs-firm-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-a"/></svg></div>
-              <div class="cs-firm-copy"><h3 data-cs-stream="firm1-title">Konkurent 1</h3><p data-cs-stream="firm1-body">Zakladanie spoločností.</p><span class="cs-source-pill">Právo firiem <span aria-hidden="true">↗</span></span></div>
+              <div class="cs-firm-copy"><h3 data-cs-stream="firm1-title">Konkurent 1</h3><p data-cs-stream="firm1-body">Zakladanie spoločností.</p></div>
             </div>
             <div class="cs-firm cs-firm-two">
               <div class="cs-firm-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-b"/></svg></div>
-              <div class="cs-firm-copy"><h3 data-cs-stream="firm2-title">Konkurent 2</h3><p data-cs-stream="firm2-body">Kontrola obchodných zmlúv.</p><span class="cs-source-pill">Obchodné právo <span aria-hidden="true">↗</span></span></div>
+              <div class="cs-firm-copy"><h3 data-cs-stream="firm2-title">Konkurent 2</h3><p data-cs-stream="firm2-body">Kontrola obchodných zmlúv.</p></div>
             </div>
             <div class="cs-firm cs-firm-three">
               <div class="cs-firm-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-c"/></svg></div>
-              <div class="cs-firm-copy"><h3 data-cs-stream="firm3-title">Konkurent 3</h3><p data-cs-stream="firm3-body">Podpora pri podnikaní za hranicami.</p><span class="cs-source-pill">Právne služby <span aria-hidden="true">↗</span></span></div>
+              <div class="cs-firm-copy"><h3 data-cs-stream="firm3-title">Konkurent 3</h3><p data-cs-stream="firm3-body">Podpora pri podnikaní za hranicami.</p></div>
             </div>
-            <div class="cs-generating" aria-hidden="true"><span></span><span></span><span></span></div>
+            
           </div>
           <div class="cs-followup"><div class="cs-user-message cs-followup-bubble" data-cs-stream="followup">Ako sa spojím s druhou kanceláriou?</div></div>
           <div class="cs-reply">
@@ -244,10 +209,10 @@
               <span class="cs-link-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-b"/></svg></span>
               <span class="cs-link-copy"><strong>Konkurent 2</strong><span>info@konkurent2.example</span></span>
             </div>
-            <span class="cs-tap" aria-hidden="true"><span class="cs-tap-ring"></span><span class="cs-tap-dot"></span></span>
+            
           </div>
         </div>
-        <div class="cs-composer" aria-hidden="true"><span class="cs-plus">+</span><span class="cs-composer-text">Spýtajte sa na čokoľvek</span><span class="cs-draft"><span class="cs-draft-inner">Ako sa spojím s druhou kanceláriou?</span></span><svg viewBox="0 0 20 24"><rect x="7" y="2" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10v2a6 6 0 0 0 12 0v-2M10 18v4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><span class="cs-voice"><i></i><i></i><i></i><i></i></span></div>
+        <div class="cs-composer" aria-hidden="true"><span class="cs-plus">+</span><span class="cs-composer-text">Spýtajte sa na čokoľvek</span><svg viewBox="0 0 20 24"><rect x="7" y="2" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10v2a6 6 0 0 0 12 0v-2M10 18v4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><span class="cs-voice"><i></i><i></i><i></i><i></i></span></div>
         <div class="cs-home-indicator" aria-hidden="true"></div>
       </div>
     </div>
@@ -257,17 +222,17 @@
 
  </div>
 
- <div class="gradient-band" aria-hidden="true"><img class="fa-band-arrow" src="assets/arrows/arrow-band.svg" alt="" width="274" height="246"></div>
-<section class="letter section"><div class="letter-label">VÁŠ ZÁKAZNÍK</div><span class="letter-arrow" aria-hidden="true"><img src="assets/arrows/arrow-customer.svg" alt="" width="101" height="132"></span><div class="letter-content"><h2>Ktorú zákazku by ste chceli dostať znova?</h2><p class="">Spomeňte si na zákazníka, s ktorým by ste radi pracovali znova. Akými slovami opísal svoj problém? Čo potreboval vedieť, kým vám zveril prácu? Jeho slovami si skúsim vyhľadať vašu službu.</p><p class="">Ako produktová dizajnérka si potom prejdem web očami človeka, ktorý je na ňom prvýkrát. Povedzme, že nájdem výborný článok o zmluvách. Keď ho dočítam, viem, či mi skontrolujete aj tú moju? Ak to musím hádať, viem, kde začať s úpravou.</p><div class="signature">Uliana.</div></div></section>
+ <div class="letter-wrap"><div class="gradient-band" aria-hidden="true"><img class="fa-band-arrow" src="assets/arrows/arrow-band.svg" alt="" width="274" height="246"></div>
+<section class="letter section"><div class="letter-label">VÁŠ ZÁKAZNÍK</div><span class="letter-arrow" aria-hidden="true"><img src="assets/arrows/arrow-customer.svg" alt="" width="101" height="131"></span><div class="letter-content"><h2>Ktorú zákazku by ste chceli dostať znova?</h2><div class="letter-cols"><p class="">Spomeňte si na zákazníka, s ktorým by ste radi pracovali znova. Akými slovami opísal svoj problém? Čo potreboval vedieť, kým vám zveril prácu? Jeho slovami si skúsim vyhľadať vašu službu.</p><p class="">Ako produktová dizajnérka si potom prejdem web očami človeka, ktorý je na ňom prvýkrát. Povedzme, že nájdem výborný článok o zmluvách. Keď ho dočítam, viem, či mi skontrolujete aj tú moju? Ak to musím hádať, viem, kde začať s úpravou.</p></div><div class="signature">Uliana.</div></div></section></div>
 
  <section class="services section panel" id="services"><div class="section-heading"><div><div class="eyebrow">SPOLUPRÁCA</div><h2>Čo dostanete za svoje peniaze?</h2></div><p class="">Ešte pred objednávkou budete vedieť, ktorú stránku upravím, čo na nej zmením a koľko to bude stáť. Rozsah závisí od toho, kde zákazník uviazne.</p></div>
 <div class="service-grid"><article class="service-row"><div class="service-head"><span class="number">01</span><h3>Keď zákazník vašu službu nenájde</h3></div><div class="service-body"><p class="">Vyskúšam otázku vášho zákazníka v Googli aj v ChatGPT. Pozriem sa, koho nájde a odkiaľ odpoveď čerpá, ak uvádza zdroje. Potom preverím, či sa k vašej službe dá dostať a ako ju na webe opisujete.</p></div><div class="deliverable">Ak odkaz vedie na starú adresu alebo stránku pred vyhľadávaním skrýva jej nastavenie, opravím to a ukážem vám výsledok kontroly.</div></article><article class="service-row"><div class="service-head"><span class="number">02</span><h3>Keď nájde stránku, ale váha s objednávkou</h3></div><div class="service-body"><p class="">Na stránku doplním odpovede, ktoré dnes dávate po telefóne. Pri kontrole zmluvy chce klient vedieť, či vám môže poslať už hotový návrh, čo na ňom posúdite a v akej podobe dostane odpoveď.</p></div><div class="deliverable">Z článku bude viesť odkaz priamo na službu. Na jej stránke bude jasné, čo si človek môže objednať a ako vás osloví.</div></article></div>
  <p class="service-note">Ak je ponuka zrozumiteľná a objednávky viaznu až po prvom telefonáte, poviem vám to pred nacenením. V takom prípade by som peniaze do prepisovania stránky nedávala.</p>
- <a class="button button-secondary" href="#contact" >Chcem návrh prvej úpravy<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
+ <a class="button button-primary" href="#contact" >Chcem návrh prvej úpravy<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
 
  <section class="work section panel section-space" id="work"><div class="section-heading"><span class="fa-arrow fa-arrow--work" aria-hidden="true"><img src="assets/arrows/arrow-work.svg" alt="" width="97" height="48"></span><div><div class="eyebrow">VYBRANÉ PROJEKTY</div><h2>Od článku k platenej konzultácii</h2></div><p class="">Pri právnej pomoci často o zákazke rozhodne jednoduchá otázka. Prečíta si advokát moju zmluvu ešte predtým, ako si zavoláme?</p></div>
 <article class="featured-case"><div class="case-copy"><div class="case-type">PRÁVNA POMOC NA SLOVENSKU</div><h3>Lawvia</h3><div class="case-subtitle">Keď čitateľ potrebuje právnika</div><p class="">Na webe Lawvia som usporiadala právny obsah podľa otázok klientov a prepojila články so službami. Na tomto príklade uvidíte, ako sa človek, ktorý si prišiel po radu, dostane ku konkrétnej ponuke. Ak vás zaujíma kontrola zmluvy advokátom na Slovensku, v článku nájdete postup, cenu aj to, čo advokát pred konzultáciou preštuduje. Výsledkom je jednorazová právna konzultácia online, ktorá vám dá písomné zhrnutie rizík zmluvy ešte pred podpisom, bez záväzku ďalšej spolupráce. Vďaka prepojeniu článku so stránkou konzultácie si termín s advokátom objednáte na pár klikov a cena vopred je jasná.</p></div><div class="case-art"><div class="lawvia-outcome">
-  <h4>Pozrite si obe stránky <img src="assets/arrows/icon-share.svg" alt="" width="18" height="18" style="width:18px;height:18px;vertical-align:-3px;margin-left:6px"></h4>
+  <h4>Pozrite si obe stránky</h4>
   <ol>
     <li>
       <strong>Máte pred sebou zmluvu na podpis.</strong>
@@ -282,7 +247,7 @@
   </ol>
 </div>
 </div></article><div class="project-list"><article class="project-row"><span class="number">02</span><div><h3>Neon-Factory</h3><div class="case-type">REALITNÁ PLATFORMA V BRUSELI</div></div><div><h4 class="project-title">Kde bude kupujúci hľadať nehnuteľnosť?</h4><p class="">Pre Neon-Factory som ešte pred spustením navrhla, ako prepojiť lokality s ponukami nehnuteľností a ktoré stránky sa majú zobrazovať vo vyhľadávaní.</p></div></article><article class="project-row"><span class="number">03</span><div><h3>Vivienne Westwood UA</h3><div class="case-type">MÓDNY E-SHOP</div></div><div><h4 class="project-title">Ako nájsť tovar v meniacom sa katalógu?</h4><p class="">V e-shope Vivienne Westwood UA som upravovala stránky produktov a kategórií. Starala som sa o ich popisy vo vyhľadávaní, dostupnosť aj rýchlosť načítania, kým sa ponuka menila podľa zásob.</p></div></article></div></section><section class="section panel section-space" id="method"><div class="section-heading"><span class="fa-arrow fa-arrow--result" aria-hidden="true"><img src="assets/arrows/arrow-result.svg" alt="" width="105" height="122"></span><div><div class="eyebrow">VÝSLEDOK PRE FIRMU</div><h2>Prišli aj zákazky, o ktoré stojíte?</h2><p class="section-lede">Pred úpravou si zaznamenám, ako ľudia stránku nachádzajú a pri ktorých otázkach vás Google alebo ChatGPT spomenie. Po zverejnení zopakujem otázky a porovnám kliknutia z Googlu za rovnako dlhé obdobia. Čo sa dialo po kliknutí, zistíme spolu s vami.</p></div></div><div class="roles"><article class="role"><div class="role-name">MAJITEĽ FIRMY</div><h3>S čím sa vám ľudia ozvali?</h3><p class="">Ak chcete kontrolovať zmluvy, zaujímajú nás najmä ľudia, ktorí vám poslali zmluvu na posúdenie. Počet kliknutí aj počet takýchto dopytov si pozrieme osobitne.</p></article><article class="role"><div class="role-name">FINANCIE</div><h3>Koľko zo zákazky zostalo firme?</h3><p class="">Pri dopytoch z tejto stránky si overíte, ktoré sa skončili objednávkou. S cenou úpravy má zmysel porovnať sumu, ktorá vám z týchto zákaziek zostala po odpočítaní nákladov.</p></article><article class="role"><div class="role-name">PRVÝ KONTAKT</div><h3>Čím sa začína rozhovor?</h3><p class="">Volá klient už s konkrétnou zmluvou, alebo sa ešte pýta, či ju vôbec skontrolujete? Opakujúca sa otázka nám ukáže, čo na stránke ešte treba spresniť.</p></article></div></section>
- <section class="contact section panel section-space" id="contact"><div class="contact-grid"><div><div><div class="eyebrow">KONTAKT</div><h2>Ktorú službu chcete predávať častejšie?</h2></div><p class="contact-intro">Pošlite mi na LinkedIn odkaz na jej stránku a napíšte, akú zákazku by ste radi získali. V odpovedi vám ukážem, čo by som na stránke zmenila ako prvé a prečo.</p><a class="button button-primary" href="https://www.linkedin.com/in/uliana-sierik/" target="_blank" rel="noopener">Napísať mi na LinkedIn<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="linkedin-handle">LinkedIn: ulianasierik<span class="fa-arrow fa-arrow--contact" aria-hidden="true"><img src="assets/arrows/arrow-contact.svg" alt="" width="57" height="55"></span></div><dl class="contact-meta"><div><dt>Pôsobenie</dt><dd>Slovensko</dd></div><div><dt>Spolupráca</dt><dd>Projekty a konzultácie na diaľku</dd></div><div><dt>Jazyky</dt><dd>angličtina · ruština · ukrajinčina · slovenčina</dd></div></dl></div><form class="brief-form" id="brief-form"><h3>Pripraviť si text správy</h3><p class="form-intro">Stačí odkaz a jedna veta. Pripravený text si môžete upraviť a poslať cez LinkedIn.</p>
+ <section class="contact section panel section-space" id="contact"><div class="contact-grid"><div><div><div class="eyebrow">KONTAKT</div><h2>Ktorú službu chcete predávať častejšie?</h2></div><p class="contact-intro">Pošlite mi na LinkedIn odkaz na jej stránku a napíšte, akú zákazku by ste radi získali. V odpovedi vám ukážem, čo by som na stránke zmenila ako prvé a prečo.</p><div class="linkedin-handle">LinkedIn: ulianasierik</div><a class="button button-primary" href="https://www.linkedin.com/in/uliana-sierik/" target="_blank" rel="noopener">Napísať mi na LinkedIn<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="fa-arrow fa-arrow--contact" aria-hidden="true"><img src="assets/arrows/arrow-contact.svg" alt="" width="57" height="55"></span><dl class="contact-meta"><div><dt>Pôsobenie</dt><dd>Slovensko</dd></div><div><dt>Spolupráca</dt><dd>Projekty a konzultácie na diaľku</dd></div><div><dt>Jazyky</dt><dd>angličtina · ruština · ukrajinčina · slovenčina</dd></div></dl></div><form class="brief-form" id="brief-form"><h3>Pripraviť si text správy</h3><p class="form-intro">Stačí odkaz a jedna veta. Pripravený text si môžete upraviť a poslať cez LinkedIn.</p>
 <label for="brief-url">Stránka vašej služby</label><input id="brief-url" name="url" type="url" autocomplete="url" placeholder="https://vasa-firma.sk" maxlength="500" required><label for="brief-problem">O aké zákazky máte záujem?</label><textarea id="brief-problem" name="problem" placeholder="Radi by sme kontrolovali viac zmlúv pre malé firmy." rows="3" maxlength="1500" required></textarea><label for="brief-email">E-mail</label><input id="brief-email" name="email" type="email" autocomplete="email" placeholder="vas@email.sk" maxlength="200" required><label for="brief-phone">Telefón (nepovinné)</label><input id="brief-phone" name="phone" type="tel" autocomplete="tel" placeholder="+421 9xx xxx xxx" maxlength="40"><button type="submit" class="button button-primary">Pripraviť správu<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="draft-result" id="draft-result" hidden><label for="message-draft">Koncept vašej správy</label><textarea id="message-draft" rows="5"></textarea><div class="draft-actions"><button type="button" class="button button-secondary" id="copy-draft">Kopírovať správu</button><a class="button button-primary" href="https://www.linkedin.com/in/uliana-sierik/" target="_blank" rel="noopener">Napísať mi na LinkedIn<svg class="arrow-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div><p class="form-status" id="form-status" role="status" aria-live="polite"></p><noscript><p class="form-note">Na prípravu konceptu treba JavaScript. Uliane môžete napísať priamo cez LinkedIn.</p></noscript></form></div><span class="logo-decor logo-decor--contact" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><ellipse cx="22" cy="22" rx="16" ry="12" stroke="currentColor" stroke-width="2" opacity=".55" transform="rotate(-18 22 22)"/><path d="M8 18a16 12 0 0 1 10-9" stroke="#7fb3e8" stroke-width="2" stroke-linecap="round" transform="rotate(-18 22 22)"/><circle cx="38" cy="36" r="4" fill="currentColor"/></svg></span></section>
 </main><footer class="footer shell"><div><a class="brand" href="#top">uliana<span>.</span></a><span class="logo-decor logo-decor--footer" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><circle cx="14" cy="14" r="9" stroke="currentColor" stroke-width="1.7" opacity=".55"/><path d="M6.5 10.5A9 9 0 0 1 20 5.8" stroke="#7fb3e8" stroke-width="1.7" stroke-linecap="round"/><circle cx="24.5" cy="24.5" r="3.4" fill="currentColor"/></svg></span><p>Uliana Sierik · SEO pre firmy</p></div><div class="footer-links"><a href="https://www.linkedin.com/in/uliana-sierik/" target="_blank" rel="noopener">LinkedIn</a></div></footer>
 <script type="application/json" id="form-copy">{"draftReady": "Text si môžete upraviť a skopírovať do správy na LinkedIn.", "copySuccess": "Text sa skopíroval. Teraz ho môžete vložiť do správy na LinkedIn.", "copyFallback": "Vyberte koncept, skopírujte ho ručne a vložte do LinkedIn."}</script>

@@ -275,3 +275,17 @@ main .chatgpt-story.is-animated .cs-device{margin:0;border-radius:30px;box-shado
 @media(min-width:1200px){.chatgpt-story .cs-device-column{padding-right:0}}
 .chatgpt-story .cs-toolbar{margin-top:8px}
 @media(max-width:1000px){.chatgpt-story .cs-playback,.chatgpt-story.is-animated .cs-playback{margin:8px 0 0}}
+
+/* Figma 1:1 static phone (no playback, pills, thinking or selection). */
+.chatgpt-story{padding:44px 130px 32px}
+.chatgpt-story .cs-stage{grid-template-columns:637px 407px;gap:56px;max-width:1100px;align-items:start}
+.chatgpt-story .cs-narrative{padding-top:15px}
+.chatgpt-story .cs-device{width:390px;height:655px;border-radius:40px;border:1px solid #dde5ec;margin-left:auto}
+.chatgpt-story .cs-firm,.chatgpt-story .cs-firm.cs-firm-active,.chatgpt-story .cs-firm.cs-selected{background:transparent;border:0;border-bottom:0;box-shadow:none;border-radius:0;padding:10px 0;margin:0}
+.chatgpt-story .cs-firm h3{font-weight:700;font-size:15px}
+.chatgpt-story .cs-link-card{border-width:1px}
+.cs-share-icon{width:20px;height:20px;flex:none}
+.fa-arrow--chat{position:static;display:block;width:158px;margin:54px 0 0 31px;transform:none;opacity:1}
+@media(max-width:1200px){.chatgpt-story{padding:36px 40px}.chatgpt-story .cs-stage{grid-template-columns:minmax(0,1fr) 390px;gap:36px}}
+@media(max-width:1000px){.chatgpt-story .cs-stage{grid-template-columns:1fr}.chatgpt-story .cs-device{margin-inline:auto}.fa-arrow--chat{margin-left:0}}
+@media(max-width:580px){.chatgpt-story{padding:28px 16px 22px}.chatgpt-story .cs-device{width:100%;height:auto;border-radius:32px}.fa-arrow--chat{width:100px}}
