@@ -55,3 +55,4 @@
 .lawvia-outcome li strong{color:#26313b}
 .lawvia-outcome a{display:inline-flex;margin-top:8px;background:var(--blue-soft);border-radius:10px;padding:9px 12px;text-decoration:none}
 .lawvia-outcome a:hover{background:var(--blue-dark);color:#fff}
+@media(max-width:580px){.lawvia-outcome{padding:18px 14px}.lawvia-outcome li{padding:16px 14px 16px 54px}}

@@ -351,3 +351,13 @@ body{overflow-x:clip}
 @media(max-width:1100px){.hero-arc{left:-6%;width:105%;height:64%}.portrait{width:100%;height:min(600px,92%)}.hero-visual .floating-ui{left:0}.hero-visual .floating-ui.second{left:auto;right:2%}.portrait-note{left:auto}}
 @media(max-width:800px){.section{padding:28px 24px}.letter-steps{grid-template-columns:1fr}.contact .fa-arrow--contact{display:none}.services .service-row .number{font-size:38px}}
 @media(max-width:580px){.shell{width:calc(100% - 24px)}.section{padding:22px 18px}.hero-visual .floating-ui{width:172px;height:auto;padding:16px}.service-head{padding:20px 20px 0}.service-body{padding:14px 20px 20px}.services .service-row .deliverable{padding:16px 20px}}
+
+/* Review fixes: method intro full width, letter outcome as a clear closing line, chart starts on the card text line */
+#method .section-heading>div{max-width:none;flex:1;min-width:0}
+#method .section-heading h2{padding-right:130px}
+#method .section-lede{max-width:none;width:100%}
+.letter .letter-outcome,.letter-content .letter-outcome{margin-top:28px;padding-left:18px;border-left:4px solid #1a65d6;font:800 clamp(20px,2vw,26px)/1.35 var(--display);letter-spacing:-.03em;color:#202123}
+.hero-visual .floating-ui .chip-chart{margin-left:-4px}
+@media(max-width:800px){#method .section-heading h2{padding-right:0}}
+#method .fa-arrow--result{top:6px;width:84px}
+@media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
