@@ -395,3 +395,15 @@ body{overflow-x:clip}
 }
 /* Projects intro: two lines on desktop */
 @media(min-width:1200px){.work .work-intro{flex:0 0 auto;max-width:none}.work .work-intro .work-quote-lead,.work .work-quote{white-space:nowrap;font-size:14px}.work .work-intro{margin-left:auto}}
+/* Phone stories: final "you lose the client" accent (animation timing untouched) */
+.chatgpt-story .cs-firm-mark,.chatgpt-story .cs-link-mark{background:transparent;box-shadow:none;padding:0}
+.loss-badge{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#fdecec;color:#b42318;border:1px solid #f6c4c0;font:700 11.5px/1.2 Manrope,Arial,sans-serif;white-space:nowrap;box-shadow:0 6px 18px rgba(180,35,24,.14);pointer-events:none}
+.loss-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#d92d20;box-shadow:0 0 0 3px rgba(217,45,32,.18)}
+.gs-lost{right:8px;bottom:-6px}
+.cs-link-card{position:relative}
+.cs-lost{right:8px;bottom:-24px}
+.google-story.is-animated .gs-lost,.chatgpt-story.is-animated .cs-lost{opacity:0;transform:translateY(6px) scale(.96);transition:opacity .45s ease,transform .45s cubic-bezier(.22,1,.36,1)}
+.google-story.is-animated[data-gs-phase="4"] .gs-lost,.chatgpt-story.is-animated.cs-show-intent .cs-lost{opacity:1;transform:none}
+
+.google-story[data-gs-phase="4"] .gs-organic>:not(.gs-lost),.google-story:not(.is-animated) .gs-organic>:not(.gs-lost){filter:grayscale(.7);opacity:.55;transition:opacity .45s ease,filter .45s ease}
+
