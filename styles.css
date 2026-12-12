@@ -407,3 +407,4 @@ body{overflow-x:clip}
 
 .google-story[data-gs-phase="4"] .gs-organic>:not(.gs-lost),.google-story:not(.is-animated) .gs-organic>:not(.gs-lost){filter:grayscale(.7);opacity:.55;transition:opacity .45s ease,filter .45s ease}
 
+.gs-organic-source>svg.gs-company-icon--brand{width:28px;height:28px;background:none;border-radius:0;padding:0;color:inherit}

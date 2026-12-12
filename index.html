@@ -37,12 +37,12 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <linearGradient id="agico-a-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2c4f80"/>
-      <stop offset="1" stop-color="#15274a"/>
+      <stop offset="0" stop-color="#2f6aae"/>
+      <stop offset="1" stop-color="#15386b"/>
     </linearGradient>
     <linearGradient id="agico-b-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4d535b"/>
-      <stop offset="1" stop-color="#24282d"/>
+      <stop offset="0" stop-color="#25987b"/>
+      <stop offset="1" stop-color="#0e5c47"/>
     </linearGradient>
     <linearGradient id="agico-c-grad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#5f7790"/>
@@ -60,18 +60,27 @@
     <rect x="20" y="41" width="24" height="2.4" fill="#fff"/>
     <rect x="18" y="45.5" width="28" height="3" fill="#fff"/>
   </symbol>
-  <!-- Konkurent 2: contract with a seal -->
+  <!-- Konkurent 2: contract with a rosette -->
   <symbol id="ag-mark-b" viewBox="0 0 64 64">
     <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#agico-b-grad)"/>
-    <path d="M21 14 H36.5 L43 20.5 V50 H21 Z" fill="#fff"/>
-    <path d="M36.5 14 V20.5 H43 Z" fill="#3a3f46"/>
-    <rect x="25" y="22" width="8" height="2.2" fill="#3a3f46"/>
-    <rect x="25" y="27" width="13.5" height="2.2" fill="#3a3f46"/>
-    <rect x="25" y="32" width="13.5" height="2.2" fill="#3a3f46"/>
-    <path d="M31.2 42 V50.5 L34 48.6 L36.8 50.5 V42 Z" fill="#3a3f46"/>
-    <circle cx="34" cy="40.5" r="5" fill="#3a3f46"/>
-    <circle cx="34" cy="40.5" r="2.6" fill="#fff"/>
+    <path d="M20 13 H36.5 L43.5 20 V50 H20 Z" fill="#fff"/>
+    <path d="M36.5 13 V20 H43.5 Z" fill="#14715a"/>
+    <rect x="24" y="24" width="15" height="2.2" rx="1" fill="#14715a"/>
+    <rect x="24" y="29" width="15" height="2.2" rx="1" fill="#14715a"/>
+    <path d="M30.2 43 L28 51 L31 49.4 L32.6 52 L34 44.5 Z M37.8 43 L40 51 L37 49.4 L35.4 52 L34 44.5 Z" fill="#fff" stroke="#14715a" stroke-width="1.1" stroke-linejoin="round"/>
+    <circle cx="34" cy="40" r="6" fill="#fff" stroke="#14715a" stroke-width="1.6" stroke-dasharray="2.2 1.2"/>
+    <circle cx="34" cy="40" r="3.4" fill="#14715a"/>
   </symbol>
+  <!-- Vaša firma: briefcase with section sign -->
+  <symbol id="ag-mark-y" viewBox="0 0 64 64">
+    <defs><linearGradient id="agico-y-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7a23a"/><stop offset="1" stop-color="#e5711a"/></linearGradient></defs>
+    <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#agico-y-grad)"/>
+    <path d="M26 21 V17.5 a2.5 2.5 0 0 1 2.5 -2.5 h7 a2.5 2.5 0 0 1 2.5 2.5 V21" fill="none" stroke="#fff" stroke-width="3"/>
+    <rect x="14" y="21" width="36" height="27" rx="4" fill="#fff"/>
+    <path d="M14 29 Q32 36 50 29" fill="none" stroke="#ec8526" stroke-width="1.6"/>
+    <text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#ec8526">§</text>
+  </symbol>
+
   <!-- Konkurent 3: scales of justice -->
   <symbol id="ag-mark-c" viewBox="0 0 64 64">
     <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#agico-c-grad)"/>
@@ -191,7 +200,7 @@
               </div>
               <article class="gs-organic">
                 
-                <div class="gs-organic-source"><span class="gs-company-icon" aria-hidden="true">Y</span><div><span>Vaša firma</span><small>vasafirma.example › sluzby-pre-firmy</small></div><span class="gs-your-tag">1. odkaz</span><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><circle cx="9" cy="3" r="1.5"/><circle cx="9" cy="9" r="1.5"/><circle cx="9" cy="15" r="1.5"/></svg></div>
+                <div class="gs-organic-source"><svg class="gs-company-icon gs-company-icon--brand" viewBox="0 0 64 64" aria-hidden="true"><use href="#ag-mark-y"/></svg><div><span>Vaša firma</span><small>vasafirma.example › sluzby-pre-firmy</small></div><span class="gs-your-tag">1. odkaz</span><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><circle cx="9" cy="3" r="1.5"/><circle cx="9" cy="9" r="1.5"/><circle cx="9" cy="15" r="1.5"/></svg></div>
                 <h4>Právne služby pre firmy</h4>
                 <p>Právna podpora pre vašu firmu. Zakladanie spoločností, obchodné zmluvy a poradenstvo pre podnikateľov.</p>
                 <span class="loss-badge gs-lost" aria-hidden="true">Zákazník odišiel ku konkurencii</span>
