@@ -442,3 +442,7 @@ main p strong,.gs-intro strong,.cs-explainer strong{font-weight:700;color:#20212
 .service-ico{margin-left:auto;flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#e8f0fb;color:#155bb5}
 .service-ico svg{width:24px;height:24px}
 .letter-content .signature{font-family:Caveat,"Segoe Script",cursive!important;font-weight:700!important;font-size:42px!important;line-height:1;color:#155bb5!important;letter-spacing:0;transform:rotate(-3deg);transform-origin:left center;display:inline-block}
+/* Stage 6: project screenshots */
+.lo-shot{display:block;margin:12px 0 4px;border:1px solid #dbe3ea;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(38,49,59,.08)}
+.lo-shot::before{content:"";display:block;height:14px;background:radial-gradient(circle at 10px 7px,#f06a5f 2.6px,transparent 3.2px),radial-gradient(circle at 20px 7px,#f4bf4f 2.6px,transparent 3.2px),radial-gradient(circle at 30px 7px,#5fc66b 2.6px,transparent 3.2px),#f1f4f7;border-bottom:1px solid #e3e8ee}
+.lo-shot img{display:block;width:100%;height:auto}
