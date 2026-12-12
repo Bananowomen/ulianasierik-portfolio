@@ -505,3 +505,20 @@ main #google-story .fa-arrow{display:none}
 }
 @media(max-width:1199px){main #google-story .gs-layout,main #chatgpt-story .cs-stage{align-items:stretch!important;text-align:left}main #google-story .gs-eyebrow,main #google-story #gs-title,main #google-story .gs-intro,main #chatgpt-story .cs-explainer{text-align:left;margin-left:0;margin-right:0;max-width:680px}main #google-story .gs-eyebrow{justify-content:flex-start}main #google-story .gs-visual,main #chatgpt-story .cs-phone-stack{align-self:center}main #google-story .gs-intro+.gs-intro,main #chatgpt-story .cs-explainer+.cs-explainer{margin-top:12px}}
 @media(max-width:1199px){main #google-story .gs-intro,main #chatgpt-story .cs-explainer{margin-bottom:0}}
+/* Round 3: Neon logo, Lawvia logo + aligned steps, services intro under heading, why block as panel */
+.project-media--neon{flex-direction:column;gap:14px}
+.project-media--neon img{width:88px!important;max-width:none}
+.neon-word{font:800 22px/1 Archivo,Arial,sans-serif;letter-spacing:-.01em;color:#0f9488}
+.work .featured-case .case-copy{position:relative}
+.case-logo{position:absolute;top:24px;right:28px;width:84px;height:auto}
+@media(max-width:580px){.case-logo{width:60px;top:16px;right:16px}}
+.work .lawvia-outcome ol>li{display:flex;flex-direction:column}
+.work .lawvia-outcome ol>li>p{flex:1 0 auto}
+.work .lawvia-outcome ol>li>a{align-self:flex-start}
+.work .lawvia-outcome .lo-shot img{aspect-ratio:960/563;object-fit:cover;width:100%;height:auto}
+#services .section-heading{display:block!important}
+#services .section-heading>p{margin:16px 0 0!important;max-width:760px;font-size:17px;line-height:1.7}
+main #why.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius-card);box-shadow:var(--shadow-sm,0 8px 30px rgba(38,49,59,.05))}
+main #why .why-card{background:#f7f9fc}
+#services .section-heading h2{margin-bottom:0!important}#services .section-heading>p{margin-top:14px!important}@media(min-width:1200px){.work .work-intro{flex-shrink:0;min-width:max-content}}
+main #services .section-heading>p{padding-top:0!important}main #why.panel{margin-top:16px;margin-bottom:16px}
