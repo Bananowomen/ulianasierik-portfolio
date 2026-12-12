@@ -92,7 +92,7 @@
     rootArrow.style.opacity = p >= .363 ? '1' : '0';
     rootArrow.style.left = (r.right - base.left + (innerWidth >= 1200 ? 42 : 17)).toFixed(2) + 'px';
     rootArrow.style.top = (r.top - base.top + r.height/2 - rootArrow.offsetHeight/2).toFixed(2) + 'px';
-    if (rootArrowLabel) rootArrowLabel.textContent = p >= .585 ? 'Kontakt na konkurenta.' : p >= .474 ? 'Pýta sa na kontakt.' : 'Kontrola zmlúv.';
+    if (rootArrowLabel) rootArrowLabel.textContent = p >= .585 ? 'E-mail na konkurenta.' : p >= .474 ? 'Hneď si pýta kontakt.' : 'Riešia presne zmluvy.';
   }
   function render(p, snap) {
     section.style.setProperty('--cs-progress', p.toFixed(4));

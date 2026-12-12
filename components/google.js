@@ -13,11 +13,11 @@
   var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   var annotations = [section.querySelector('.gs-callout-ai'), section.querySelector('.gs-callout-web'), section.querySelector('.gs-callout-here')];
   var PHASES = [
-    'Zákazník hľadá právnika. Váš web je prvý medzi odkazmi.',
-    'Nad vaším odkazom sa objavia tri konkurenčné firmy.',
-    'Všíma si kanceláriu, ktorá rieši zmluvy.',
-    'Váš web je prvý medzi odkazmi. V odpovedi AI však chýba.',
-    'Váš web je prvý medzi odkazmi. V odpovedi AI však chýba.'
+    'Človek hľadá právnika. Váš web je na prvom mieste.',
+    'Nad vami sa však otvorí odpoveď AI a posunie vás nižšie.',
+    'AI menuje tri iné kancelárie. Druhá rieši zmluvy.',
+    'Zákazník klikne na ňu. K vášmu odkazu sa ani nedostane.',
+    'Zákazník klikne na ňu. K vášmu odkazu sa ani nedostane.'
   ];
   var duration = 10500;
   var enabled = false, started = false, paused = false, finished = false, visible = false;
