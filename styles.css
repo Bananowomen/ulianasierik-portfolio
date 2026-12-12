@@ -366,7 +366,8 @@ body{overflow-x:clip}
 .work-quote{margin:6px 0 0;padding:0;border:0;font:600 15px/1.8 var(--body);font-style:normal;letter-spacing:0;color:#26313b}
 /* Nav: grey by default, only the current section blue + underlined */
 .nav a{text-decoration:none}
-.nav a.sm-current{color:#1a65d6;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;background-size:0 0}
+.nav a,.nav a.sm-current{color:var(--muted);text-decoration:none;background-size:0 0}
+.nav a:hover,.nav a:focus-visible{color:#1a65d6;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
 /* Services: solid numbers, check centered in its circle */
 .services .service-row .number{color:var(--blue-dark);-webkit-text-stroke:0}
 .services .service-row .deliverable{display:flex;align-items:flex-start;gap:12px}
@@ -377,3 +378,18 @@ body{overflow-x:clip}
 .brief-form.is-sent .form-status{padding:14px 16px;border-radius:12px;background:#e8f6ee;color:#0b6b43}
 .brief-form.is-failed .form-status{padding:14px 16px;border-radius:12px;background:#fdecec;color:#a12626}
 .brief-form button[disabled]{opacity:.6;cursor:progress}
+/* Stories (Google, ChatGPT): Figma text width, wider phones placed next to the text, group centered */
+@media(min-width:1200px){
+ main #google-story .gs-layout{grid-template-columns:minmax(0,590px) 384px;gap:44px;max-width:none;justify-content:center;padding-right:124px}
+ main #google-story,main #chatgpt-story{padding-left:40px;padding-right:40px}
+ main #google-story .gs-layout{align-items:start}
+ main #google-story .gs-heading{max-width:none}
+ main #google-story .gs-visual{justify-content:flex-start}
+ main #google-story .gs-stage{padding-right:0;justify-content:flex-start}
+ main #google-story.is-animated .gs-phone{width:384px;aspect-ratio:auto}
+ main #chatgpt-story .cs-stage{grid-template-columns:minmax(0,590px) 384px;gap:44px;max-width:none;justify-content:center;padding-right:124px}
+ main #chatgpt-story .cs-device-column{padding-right:0;justify-content:flex-start}
+ main #chatgpt-story.is-animated .cs-device{width:384px;aspect-ratio:auto;margin:0}
+ main #google-story .gs-heading h2,main #chatgpt-story .cs-narrative h2{font:800 clamp(40px,3.4vw,49px)/1.12 Archivo,Arial,sans-serif;letter-spacing:-.045em}
+ main #google-story .gs-intro,main #chatgpt-story .cs-explainer{font-size:17px;line-height:1.8;color:#546370;max-width:none}
+}
