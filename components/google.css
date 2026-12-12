@@ -100,34 +100,11 @@
 .gs-mobile-focus{padding-top:8px}
 @media(max-width:1000px){.google-story.is-animated .gs-playback{margin:8px 0 0}}
 
-/* Figma 1:1 static phone (no playback, callouts or progress). */
-.google-story{position:relative;padding:44px 130px 32px}
-.gs-layout{grid-template-columns:621px 423px;gap:56px;max-width:1100px;align-items:start}
-.gs-narrative{position:static;padding-top:15px}
-.gs-heading{max-width:621px}
-.gs-phone{width:376px;height:674px;display:flex;flex-direction:column}
-.gs-results-viewport{flex:1 1 auto;min-height:0;overflow:hidden}
-.gs-wordmark{font-weight:400}
-.gs-aio-heading{font-weight:700}
-.gs-firm-content h4{font-weight:400}
-.gs-your-tag{font-weight:700;font-size:10.5px}
-.fa-arrow--google{width:86px;left:737px;top:81px;transform:rotate(-3.1deg);opacity:1}
-@media(max-width:1200px){.google-story{padding:36px 40px}.gs-layout{grid-template-columns:minmax(0,1fr) 376px;gap:36px}.fa-arrow--google{display:none}}
-@media(max-width:1000px){.gs-layout{grid-template-columns:1fr}.gs-phone{margin-inline:auto}}
-@media(max-width:580px){.google-story{padding:28px 16px 22px}.gs-phone{width:100%;height:auto}}
-
-/* Second pass: paragraph rhythm from spec y (title 1008, texts 1197/1282/1397), arrow fully visible. */
-.google-story{overflow:visible}
-.gs-heading .gs-intro-1{margin-top:79px!important}
-.gs-heading .gs-intro-2{margin-top:23px!important}
-.gs-heading .gs-intro-3{margin-top:56px!important}
-.gs-firm-icon--empty{background:transparent}
-.fa-arrow--google{left:737px;top:81px;width:86px;height:41px;z-index:5;overflow:visible}
-@media(max-width:1000px){.gs-heading .gs-intro-1{margin-top:18px!important}.gs-heading .gs-intro-3{margin-top:18px!important}}
-/* Design pass 3: relative columns, lighter phone shadow */
-.gs-layout{grid-template-columns:minmax(0,1fr) minmax(0,376px);max-width:1100px}
-.gs-heading{max-width:none}
-.gs-phone{width:min(376px,100%);box-shadow:0 8px 30px rgba(36,63,92,.08)}
-.fa-arrow--google{left:58%}
-@media(max-width:1200px){.gs-layout{grid-template-columns:minmax(0,1fr) minmax(0,376px)}}
-@media(max-width:1000px){.gs-layout{grid-template-columns:minmax(0,1fr)}.gs-phone{margin-inline:auto}}
+/* Figma arrows next to the animated stories (animation itself untouched). */
+.fa-arrow{position:absolute;pointer-events:none;z-index:3}
+.gs-narrative,.cs-narrative{position:relative}
+.fa-arrow--google{width:84px;right:6px;top:-14px;transform:rotate(-4deg);opacity:.92}
+.fa-arrow--chat{position:static;display:block;width:122px;margin:16px 0 4px 6px;transform:rotate(2deg);opacity:.92}
+@media(max-width:1100px){.fa-arrow--google{width:68px}}
+@media(max-width:800px){.fa-arrow--chat{width:104px}}
+@media(max-width:580px){.fa-arrow--google{display:none}.fa-arrow--chat{width:88px}}

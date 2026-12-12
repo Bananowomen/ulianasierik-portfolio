@@ -24,6 +24,8 @@
 <noscript><style>.brief-form,.menu-toggle{display:none} @media(max-width:580px){.site-top .nav{display:flex;position:static;gap:12px;padding:0;box-shadow:none}}</style></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Uliana Sierik", "jobTitle": "Špecialistka na SEO a vyhľadávanie s AI", "url": "https://ulianasierik.com/", "sameAs": ["https://www.linkedin.com/in/uliana-sierik/"], "description": "Pomáham firmám dostať zákazníka od otázky v Googli alebo v ChatGPT k službe, ktorú si u nich môže objednať. Pozrite si príklady mojej práce.", "knowsAbout": ["Technické SEO", "Architektúra obsahu", "Štruktúrované dáta", "Viditeľnosť vo vyhľadávaní s AI"], "knowsLanguage": ["en", "ru", "uk", "sk"]}</script>
 <script src="script.js" defer></script>
+<script src="components/google.js" defer></script>
+<script src="components/chatgpt.js" defer></script>
 <script src="components/hero-motion.js" defer></script>
 <script src="components/site-motion.js" defer></script>
 </head>
@@ -95,14 +97,23 @@
       <header class="gs-heading">
         <p class="gs-eyebrow" data-copy="google.eyebrow">VYHĽADÁVANIE V GOOGLI</p>
         <h2 id="gs-title" data-copy="google.title">Váš web je prvý.<br>Koho si všimne SKÔR?</h2>
-        <p class="gs-intro gs-intro-1" data-copy="google.intro">Podnikateľ má na stole zmluvu na podpis. Hľadá právnika. Povedzme, že prvý odkaz v Googli vedie k vám.</p>
-        <p class="gs-intro gs-intro-2">Ešte nad odkazom mu Google ukáže tri kancelárie. Pri druhej vidí „Obchodné zmluvy“. Má dôvod pozrieť sa najskôr na ňu.</p>
-        <p class="gs-intro gs-intro-3">Vyberie si kanceláriu z Prehľadu AI a kontakt si nájde rovno pri nej. Vašu prvú pozíciu si nemusí ani všimnúť. Rozhodnutie padne nad bežnými odkazmi — a návšteva, ktorá mohla prísť k vám, pokračuje ku konkurencii.</p>
+        <p class="gs-intro" data-copy="google.intro">Podnikateľ má na stole zmluvu na podpis. Hľadá právnika. Povedzme, že prvý odkaz v Googli vedie k vám.</p>
+        <p class="gs-intro">Ešte nad odkazom mu Google ukáže tri kancelárie. Pri druhej vidí „Obchodné zmluvy“. Má dôvod pozrieť sa najskôr na ňu.</p>
+        <p class="gs-intro">Vyberie si kanceláriu z Prehľadu AI a kontakt si nájde rovno pri nej. Vašu prvú pozíciu si nemusí ani všimnúť. Rozhodnutie padne nad bežnými odkazmi — a návšteva, ktorá mohla prísť k vám, pokračuje ku konkurencii.</p>
 
       </header>
+      <p class="gs-static-outcome">Ukážka: tri konkurenčné firmy v odpovedi AI. Váš web je prvý medzi bežnými odkazmi, no v odpovedi chýba.</p>
+      <div class="gs-playback">
+        <div class="gs-progress" aria-hidden="true"><span class="gs-progress-fill"></span></div>
+        <p class="gs-mobile-focus" aria-hidden="true"></p>
+        <div class="gs-toolbar"><div class="gs-controls"><button type="button" class="gs-btn gs-btn-toggle" data-gs-toggle>Pozastaviť</button><button type="button" class="gs-btn" data-gs-replay>Prehrať znova</button></div></div>
+      </div>
     </div>
     <div class="gs-visual">
       <div class="gs-stage">
+        <div class="gs-callout gs-callout-ai" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>AI odporúča<br>konkurenciu.</span></div>
+        <div class="gs-callout gs-callout-web" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Váš web.<br>Prvý odkaz.</span></div>
+        <div class="gs-callout gs-callout-here" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tu riešia<br>zmluvy.</span></div>
         <div class="gs-phone" role="img" aria-label="Mobilné vyhľadávanie Google na dopyt právnik pre firmy na Slovensku. Prehľad AI menuje troch konkurentov nad prvým organickým výsledkom, ktorým je Vaša firma.">
           <div class="gs-status" aria-hidden="true">
             <span class="gs-time">9:41</span>
@@ -137,20 +148,23 @@
                 <div class="gs-aio-expansion">
                   <div class="gs-competitor-list">
                     <article class="gs-competitor gs-competitor-a">
-                      <span class="gs-firm-icon gs-firm-icon--empty" aria-hidden="true"></span>
+                      
+                      <svg class="gs-firm-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#ag-mark-a"/></svg>
                       <div class="gs-firm-content"><h4>Konkurent 1</h4><p>Zakladanie firiem</p></div>
                     </article>
-                    <article class="gs-competitor gs-competitor-b">
+                    <article class="gs-competitor gs-competitor-b"><span class="gs-pointer" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 3l13 9-7 1.5L9 20 6 3Z" fill="#202124" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="gs-ripple"></span></span>
                       
                       <svg class="gs-firm-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#ag-mark-b"/></svg>
                       <div class="gs-firm-content"><h4>Konkurent 2</h4><p>Obchodné zmluvy</p></div>
                     </article>
                     <article class="gs-competitor gs-competitor-c">
-                      <span class="gs-firm-icon gs-firm-icon--empty" aria-hidden="true"></span>
+                      
+                      <svg class="gs-firm-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#ag-mark-c"/></svg>
                       <div class="gs-firm-content"><h4>Konkurent 3</h4><p>Právne poradenstvo</p></div>
                     </article>
                   </div>
                 </div>
+                <div class="gs-show-more" aria-hidden="true"><span>Zobraziť viac</span><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
               </div>
               <article class="gs-organic">
                 
@@ -176,29 +190,46 @@
       <p class="cs-explainer">Stačí sa opýtať, ako sa s ňou spojí. Má e-mail na vášho konkurenta. Na vašom webe po tomto výbere neostane ani návšteva.</p>
       <p class="cs-explainer">Rozhodujúci krok sa teda odohrá priamo v rozhovore. Kancelária, ktorú ChatGPT nespomenie, pre neho v tej chvíli neexistuje — ani keď ju Google radí na prvé miesto.</p>
       <span class="fa-arrow fa-arrow--chat" aria-hidden="true"><img src="assets/arrows/arrow-chat.svg" alt="" width="158" height="142"></span>
+      <div class="cs-playback">
+        <div class="cs-progress" aria-hidden="true"><span class="cs-progress-fill"></span></div>
+        <div class="cs-phase-note" aria-hidden="true">
+          <p data-phase-text="question">Zákazník chce právnika pre svoju firmu.</p>
+          <p data-phase-text="offer">V odpovedi sa objavujú mená kancelárií.</p>
+          <p data-phase-text="choose">Vyberie si jednu a pýta sa na kontakt.</p>
+          <p data-phase-text="web">ChatGPT mu dá kontakt na konkurenta.</p>
+          <p data-phase-text="intent">Má e-mail na kanceláriu, ktorá rieši zmluvy.</p>
+        </div>
+        <div class="cs-toolbar"><div class="cs-controls"><button type="button" class="cs-btn cs-pause" aria-pressed="false">Pozastaviť</button><button type="button" class="cs-btn cs-replay">Prehrať znova</button></div></div>
+      </div>
     </div>
     <div class="cs-phone-stack">
     <div class="cs-device-column">
+      <div class="cs-explain-arrow" aria-hidden="true"><svg viewBox="0 0 36 14" fill="none"><path d="M35 7H2M8 1L2 7L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="cs-callout-text">Kontrola zmlúv.</span></div>
       <div class="cs-device" aria-label="Konverzácia v ChatGPT, ktorá odporúča tri konkurenčné právne kancelárie">
         <div class="cs-status" aria-hidden="true"><span>9:41</span><div class="cs-status-icons"><svg viewBox="0 0 20 14"><path d="M2 11v-2m5 2V6m5 5V3m5 8V1" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><svg viewBox="0 0 20 14"><path d="M2 4c4-4 12-4 16 0M5 7c3-3 7-3 10 0M8 10c1-1 3-1 4 0" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="10" cy="12" r="1" fill="currentColor"/></svg><svg viewBox="0 0 27 14"><rect x="1" y="1" width="22" height="12" rx="3" stroke="currentColor" fill="none" stroke-width="1.2"/><rect x="3" y="3" width="18" height="8" rx="1.5" fill="currentColor"/><path d="M25 5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div></div>
-        <div class="cs-app-header"><svg class="cs-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>ChatGPT <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><img class="cs-share-icon" src="assets/arrows/icon-share.svg" alt="" width="20" height="20" aria-hidden="true"></div>
+        <div class="cs-app-header"><svg class="cs-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>ChatGPT <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><svg class="cs-compose-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M14 4l3-3 6 6-3 3M10 14l10-10M10 14l-1 4 4-1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <div class="cs-conversation">
           <div class="cs-user-message">Viete mi odporučiť právnika pre firmy na Slovensku?</div>
+          <div class="cs-thinking" aria-hidden="true">
+            <span class="cs-thinking-label">Premýšľa</span>
+            <span class="cs-thinking-dots"><i></i><i></i><i></i></span>
+            <span class="cs-thinking-bar"><i></i></span>
+          </div>
           <div class="cs-assistant-message">
             <p class="cs-answer-intro" data-cs-stream="intro">Tu sú tri kancelárie na zváženie:</p>
             <div class="cs-firm cs-firm-one">
-              <div class="cs-firm-mark cs-firm-mark--empty" aria-hidden="true"></div>
-              <div class="cs-firm-copy"><h3 data-cs-stream="firm1-title">Konkurent 1</h3><p data-cs-stream="firm1-body">Zakladanie spoločností.</p></div>
+              <div class="cs-firm-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-a"/></svg></div>
+              <div class="cs-firm-copy"><h3 data-cs-stream="firm1-title">Konkurent 1</h3><p data-cs-stream="firm1-body">Zakladanie spoločností.</p><span class="cs-source-pill">Právo firiem <span aria-hidden="true">↗</span></span></div>
             </div>
             <div class="cs-firm cs-firm-two">
               <div class="cs-firm-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-b"/></svg></div>
-              <div class="cs-firm-copy"><h3 data-cs-stream="firm2-title">Konkurent 2</h3><p data-cs-stream="firm2-body">Kontrola obchodných zmlúv.</p></div>
+              <div class="cs-firm-copy"><h3 data-cs-stream="firm2-title">Konkurent 2</h3><p data-cs-stream="firm2-body">Kontrola obchodných zmlúv.</p><span class="cs-source-pill">Obchodné právo <span aria-hidden="true">↗</span></span></div>
             </div>
             <div class="cs-firm cs-firm-three">
-              <div class="cs-firm-mark cs-firm-mark--empty" aria-hidden="true"></div>
-              <div class="cs-firm-copy"><h3 data-cs-stream="firm3-title">Konkurent 3</h3><p data-cs-stream="firm3-body">Podpora pri podnikaní za hranicami.</p></div>
+              <div class="cs-firm-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-c"/></svg></div>
+              <div class="cs-firm-copy"><h3 data-cs-stream="firm3-title">Konkurent 3</h3><p data-cs-stream="firm3-body">Podpora pri podnikaní za hranicami.</p><span class="cs-source-pill">Právne služby <span aria-hidden="true">↗</span></span></div>
             </div>
-            
+            <div class="cs-generating" aria-hidden="true"><span></span><span></span><span></span></div>
           </div>
           <div class="cs-followup"><div class="cs-user-message cs-followup-bubble" data-cs-stream="followup">Ako sa spojím s druhou kanceláriou?</div></div>
           <div class="cs-reply">
@@ -207,10 +238,10 @@
               <span class="cs-link-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ag-mark-b"/></svg></span>
               <span class="cs-link-copy"><strong>Konkurent 2</strong><span>info@konkurent2.example</span></span>
             </div>
-            
+            <span class="cs-tap" aria-hidden="true"><span class="cs-tap-ring"></span><span class="cs-tap-dot"></span></span>
           </div>
         </div>
-        <div class="cs-composer" aria-hidden="true"><span class="cs-plus">+</span><span class="cs-composer-text">Spýtajte sa na čokoľvek</span><svg viewBox="0 0 20 24"><rect x="7" y="2" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10v2a6 6 0 0 0 12 0v-2M10 18v4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><span class="cs-voice"><i></i><i></i><i></i><i></i></span></div>
+        <div class="cs-composer" aria-hidden="true"><span class="cs-plus">+</span><span class="cs-composer-text">Spýtajte sa na čokoľvek</span><span class="cs-draft"><span class="cs-draft-inner">Ako sa spojím s druhou kanceláriou?</span></span><svg viewBox="0 0 20 24"><rect x="7" y="2" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10v2a6 6 0 0 0 12 0v-2M10 18v4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><span class="cs-voice"><i></i><i></i><i></i><i></i></span></div>
         <div class="cs-home-indicator" aria-hidden="true"></div>
       </div>
     </div>

@@ -361,3 +361,17 @@ body{overflow-x:clip}
 @media(max-width:800px){#method .section-heading h2{padding-right:0}}
 #method .fa-arrow--result{top:6px;width:84px}
 @media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Services: minimal two columns (no cards, badges or colored strips). */
+.services .service-grid{gap:56px;margin-top:40px}
+.services .service-row,.services .service-row:hover{display:flex;flex-direction:column;border:0;border-top:1px solid #dfe5ea;border-radius:0;background:none;box-shadow:none;transform:none;padding:0}
+.services .service-head{display:flex;align-items:baseline;gap:14px;padding:26px 0 0}
+.services .service-row .number{min-width:0;padding:0;background:none;border-radius:0;font:700 15px/1 var(--body);letter-spacing:0;color:var(--blue-dark);-webkit-text-stroke:0}
+.services .service-row h3{font-size:22px;padding-top:0;margin:0}
+.services .service-body{padding:14px 0 0}
+.services .service-body p{margin:0;color:#3b4650}
+.services .service-row .deliverable{margin-top:18px;padding:0;background:none;border:0;color:#202123;font-size:16px;font-weight:600}
+.services .service-row .deliverable::before{content:none}
+.services .service-note{margin-top:40px;max-width:none;padding:0;border:0;background:none;color:#5b6670}
+@media(max-width:800px){.services .service-grid{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:24px}.services .service-row h3{font-size:20px}}
+.services .service-row,.services .service-row:hover{gap:0;height:auto}.services .service-body{flex:none}.services .service-head h3,.services .service-body p{margin:0}.services .service-row .deliverable{margin-top:14px}
