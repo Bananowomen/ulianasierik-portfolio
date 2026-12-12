@@ -366,8 +366,8 @@ body{overflow-x:clip}
 .work-quote{margin:6px 0 0;padding:0;border:0;font:600 15px/1.8 var(--body);font-style:normal;letter-spacing:0;color:#26313b}
 /* Nav: grey by default, only the current section blue + underlined */
 .nav a{text-decoration:none}
-.nav a,.nav a.sm-current{color:var(--muted);text-decoration:none;background-size:0 0}
-.nav a:hover,.nav a:focus-visible{color:#1a65d6;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.site-top .nav a,.site-top .nav a.sm-current{color:var(--muted);text-decoration:none;background-size:0% 1.5px}
+.site-top .nav a:hover,.site-top .nav a:focus-visible{color:#1a65d6;text-decoration:none;background-size:100% 1.5px}
 /* Services: solid numbers, check centered in its circle */
 .services .service-row .number{color:var(--blue-dark);-webkit-text-stroke:0}
 .services .service-row .deliverable{display:flex;align-items:flex-start;gap:12px}
