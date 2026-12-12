@@ -419,3 +419,7 @@ body{overflow-x:clip}
 .eyebrow-logo--openai{color:#111}
 .floating-ui.second .floating-top{white-space:nowrap;gap:8px}.floating-ui.second .brand-pair .brand-ico{width:18px;height:18px}.brand-pair{gap:4px}
 .chatgpt-story .cs-app-header .cs-header-logo{color:#111;opacity:1;width:17px;height:17px;stroke:none}
+/* Stage 2: photo edges, phone arrows on small screens, hero card on mobile */
+.hero-visual .portrait{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 13%,#000 87%,transparent 100%),linear-gradient(to bottom,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 13%,#000 87%,transparent 100%),linear-gradient(to bottom,#000 80%,transparent 100%);mask-composite:intersect}
+@media(max-width:1199px){.google-story.is-animated .gs-callout,.chatgpt-story.is-animated .cs-explain-arrow{display:none}}
+@media(max-width:580px){.hero .hero-visual .floating-ui:not(.second){left:auto;right:4px;top:auto;bottom:8px;width:150px;height:auto;padding:10px 12px}.hero .hero-visual .floating-ui:not(.second) .chip-chart{display:none}.hero .hero-visual .floating-ui:not(.second) .floating-tag{font-size:10px}}
