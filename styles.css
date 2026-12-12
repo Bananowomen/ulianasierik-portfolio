@@ -408,3 +408,14 @@ body{overflow-x:clip}
 .google-story[data-gs-phase="4"] .gs-organic>:not(.gs-lost),.google-story:not(.is-animated) .gs-organic>:not(.gs-lost){filter:grayscale(.7);opacity:.55;transition:opacity .45s ease,filter .45s ease}
 
 .gs-organic-source>svg.gs-company-icon--brand{width:28px;height:28px;background:none;border-radius:0;padding:0;color:inherit}
+/* Stage 1: real brand marks */
+.brand-ico{display:block;width:22px;height:22px;flex:none}
+.brand-ico--openai{color:#111}
+.brand-pair{display:inline-flex;align-items:center;gap:6px}
+.floating-ui .floating-top .brand-ico{width:22px;height:22px}
+.cs-header-logo{width:17px;height:17px;margin-right:6px;vertical-align:-3px;color:#111}
+.chatgpt-story .cs-ai-avatar{display:block;width:22px;height:22px;padding:4px;margin:0 0 8px;border:1px solid #e3e3e3;border-radius:50%;color:#111;box-sizing:content-box}
+.eyebrow-logo{display:inline-block;width:16px;height:16px;margin-right:8px;vertical-align:-3px}
+.eyebrow-logo--openai{color:#111}
+.floating-ui.second .floating-top{white-space:nowrap;gap:8px}.floating-ui.second .brand-pair .brand-ico{width:18px;height:18px}.brand-pair{gap:4px}
+.chatgpt-story .cs-app-header .cs-header-logo{color:#111;opacity:1;width:17px;height:17px;stroke:none}
