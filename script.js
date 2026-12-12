@@ -34,13 +34,13 @@ form?.addEventListener('submit', async event => {
   form.classList.remove('is-sent', 'is-failed');
   status.textContent = copy.sending;
   try {
-    const response = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+    const response = await fetch('https://ulianasierik-bot.ulianasierik-bot.workers.dev/form', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data)
     });
     const result = await response.json().catch(() => ({}));
-    if (!response.ok || String(result.success) === 'false') throw new Error(result.message || 'Send failed');
+    if (!response.ok || !result.ok) throw new Error('Send failed');
     form.reset();
     form.classList.add('is-sent');
     status.textContent = copy.sent;
@@ -51,3 +51,13 @@ form?.addEventListener('submit', async event => {
     button.disabled = false;
   }
 });
+
+// Visit count for the daily Telegram report (no cookies).
+if (location.protocol === 'https:') {
+  fetch('https://ulianasierik-bot.ulianasierik-bot.workers.dev/hit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ref: document.referrer }),
+    keepalive: true
+  }).catch(() => {});
+}

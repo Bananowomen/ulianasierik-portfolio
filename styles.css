@@ -393,3 +393,5 @@ body{overflow-x:clip}
  main #google-story .gs-heading h2,main #chatgpt-story .cs-narrative h2{font:800 clamp(40px,3.4vw,49px)/1.12 Archivo,Arial,sans-serif;letter-spacing:-.045em}
  main #google-story .gs-intro,main #chatgpt-story .cs-explainer{font-size:17px;line-height:1.8;color:#546370;max-width:none}
 }
+/* Projects intro: two lines on desktop */
+@media(min-width:1200px){.work .work-intro{flex:0 0 auto;max-width:none}.work .work-intro .work-quote-lead,.work .work-quote{white-space:nowrap;font-size:14px}.work .work-intro{margin-left:auto}}
