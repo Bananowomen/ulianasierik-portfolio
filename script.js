@@ -22,31 +22,32 @@ document.addEventListener('keydown', event => {
 });
 
 const form = document.getElementById('brief-form');
-const draft = document.getElementById('message-draft');
 const status = document.getElementById('form-status');
 const copy = JSON.parse(document.getElementById('form-copy').textContent);
-form?.addEventListener('submit', event => {
+form?.addEventListener('submit', async event => {
   event.preventDefault();
   if (!form.reportValidity()) return;
-  const data = new FormData(form);
-  const url = data.get('url').trim();
-  const goal = data.get('problem').trim();
-  const email = data.get('email').trim();
-  const phone = data.get('phone').trim();
-  const contactLine = phone ? `\nKontakt: ${email}, ${phone}` : `\nKontakt: ${email}`;
-  draft.value = `Dobrý deň, posielam vám stránku našej služby.\n${url}\n\n${goal}\n${contactLine}\n\nČo by ste na stránke upravili ako prvé?`;
-  document.getElementById('draft-result').hidden = false;
-  status.textContent = copy.draftReady;
-  draft.focus();
-});
-document.getElementById('copy-draft')?.addEventListener('click', async () => {
+  const button = form.querySelector('button[type="submit"]');
+  const data = Object.fromEntries(new FormData(form));
+  if (data._honey) return;
+  button.disabled = true;
+  form.classList.remove('is-sent', 'is-failed');
+  status.textContent = copy.sending;
   try {
-    if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
-    await navigator.clipboard.writeText(draft.value);
-    status.textContent = copy.copySuccess;
+    const response = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(data)
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || String(result.success) === 'false') throw new Error(result.message || 'Send failed');
+    form.reset();
+    form.classList.add('is-sent');
+    status.textContent = copy.sent;
   } catch {
-    draft.focus();
-    draft.select();
-    status.textContent = copy.copyFallback;
+    form.classList.add('is-failed');
+    status.textContent = copy.failed;
+  } finally {
+    button.disabled = false;
   }
 });

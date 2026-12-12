@@ -200,7 +200,6 @@ main .services .service-row::before{content:none}
 /* === Figma 1:1 (frame 1920w light, spec-1920.txt) === */
 body{overflow-x:clip}
 .site-top{padding-inline:70px}
-.nav a[href="#contact"]{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 .button-primary{background:var(--blue-dark);box-shadow:none}
 .button-primary:hover{background:var(--blue-hover);box-shadow:none}
 .button-secondary{background:var(--blue-soft);color:var(--blue-dark);box-shadow:none;border:none}
@@ -362,16 +361,19 @@ body{overflow-x:clip}
 #method .fa-arrow--result{top:6px;width:84px}
 @media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
 
-/* Services: minimal two columns (no cards, badges or colored strips). */
-.services .service-grid{gap:56px;margin-top:40px}
-.services .service-row,.services .service-row:hover{display:flex;flex-direction:column;border:0;border-top:1px solid #dfe5ea;border-radius:0;background:none;box-shadow:none;transform:none;padding:0}
-.services .service-head{display:flex;align-items:baseline;gap:14px;padding:26px 0 0}
-.services .service-row .number{min-width:0;padding:0;background:none;border-radius:0;font:700 15px/1 var(--body);letter-spacing:0;color:var(--blue-dark);-webkit-text-stroke:0}
-.services .service-row h3{font-size:22px;padding-top:0;margin:0}
-.services .service-body{padding:14px 0 0}
-.services .service-body p{margin:0;color:#3b4650}
-.services .service-row .deliverable{margin-top:18px;padding:0;background:none;border:0;color:#202123;font-size:16px;font-weight:600}
-.services .service-row .deliverable::before{content:none}
-.services .service-note{margin-top:40px;max-width:none;padding:0;border:0;background:none;color:#5b6670}
-@media(max-width:800px){.services .service-grid{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:24px}.services .service-row h3{font-size:20px}}
-.services .service-row,.services .service-row:hover{gap:0;height:auto}.services .service-body{flex:none}.services .service-head h3,.services .service-body p{margin:0}.services .service-row .deliverable{margin-top:14px}
+
+/* Projects intro: plain text, no blue italic quote */
+.work-quote{margin:6px 0 0;padding:0;border:0;font:600 15px/1.8 var(--body);font-style:normal;letter-spacing:0;color:#26313b}
+/* Nav: grey by default, only the current section blue + underlined */
+.nav a{text-decoration:none}
+.nav a.sm-current{color:#1a65d6;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;background-size:0 0}
+/* Services: solid numbers, check centered in its circle */
+.services .service-row .number{color:var(--blue-dark);-webkit-text-stroke:0}
+.services .service-row .deliverable{display:flex;align-items:flex-start;gap:12px}
+.services .service-row .deliverable::before{content:'';flex:none;display:block;width:24px;height:24px;margin:0;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 8.8' fill='none' stroke='%23155bb5' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/24px 24px no-repeat;vertical-align:0}
+/* Contact form: sends to e-mail */
+.brief-form .form-honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.brief-form .form-status{margin:14px 0 0;font-weight:600;color:#26313b}
+.brief-form.is-sent .form-status{padding:14px 16px;border-radius:12px;background:#e8f6ee;color:#0b6b43}
+.brief-form.is-failed .form-status{padding:14px 16px;border-radius:12px;background:#fdecec;color:#a12626}
+.brief-form button[disabled]{opacity:.6;cursor:progress}
