@@ -522,3 +522,10 @@ main #why.panel{background:#fff;border:1px solid var(--line);border-radius:var(-
 main #why .why-card{background:#f7f9fc}
 #services .section-heading h2{margin-bottom:0!important}#services .section-heading>p{margin-top:14px!important}@media(min-width:1200px){.work .work-intro{flex-shrink:0;min-width:max-content}}
 main #services .section-heading>p{padding-top:0!important}main #why.panel{margin-top:16px;margin-bottom:16px}
+
+/* spacing pass: uniform gaps between blocks + services CTA */
+main #google-story,main #chatgpt-story,main #why,main #services,main #work,main #method{margin-top:0!important;margin-bottom:32px!important}
+main #contact{margin-top:0!important}
+main #services>.button{margin-top:32px}
+@media(max-width:800px){main #google-story,main #chatgpt-story,main #why,main #services,main #work,main #method{margin-bottom:20px!important}main #services>.button{margin-top:24px}}
+main .work .lawvia-outcome ol>li>a{margin-top:16px!important}
