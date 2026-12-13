@@ -529,3 +529,12 @@ main #contact{margin-top:0!important}
 main #services>.button{margin-top:32px}
 @media(max-width:800px){main #google-story,main #chatgpt-story,main #why,main #services,main #work,main #method{margin-bottom:20px!important}main #services>.button{margin-top:24px}}
 main .work .lawvia-outcome ol>li>a{margin-top:16px!important}
+/* neon wordmark font + projects quote card */
+main .neon-word{font:700 24px/1 "Space Grotesk",Archivo,Arial,sans-serif;letter-spacing:-.02em;color:#0f9488}
+main .work .work-intro{position:relative;background:#f3f7fc;border:1px solid #dce6f2;border-left:4px solid #155bb5;border-radius:6px 16px 16px 6px;padding:18px 24px 18px 52px;margin-top:20px;min-width:0!important;max-width:480px;align-self:flex-end}
+main .work .work-intro::before{content:"\201C";position:absolute;left:16px;top:6px;font:800 48px/1 Archivo,Georgia,serif;color:#155bb5;opacity:.85}
+main .work .work-intro .work-quote-lead{white-space:normal!important;font-size:13px!important;line-height:1.5;color:#5d6b77;margin:0}
+main .work .work-quote{white-space:normal!important;margin:6px 0 0!important;font:700 17px/1.45 Archivo,Arial,sans-serif!important;letter-spacing:-.01em;color:#1a2530}
+@media(max-width:800px){main .work .work-intro{max-width:none;padding:16px 18px 16px 46px}main .work .work-intro::before{left:12px;font-size:42px}main .work .work-quote{font-size:16px!important}}
+main .work .work-intro{flex:0 1 460px!important;width:auto!important}
+main #services .section-heading>p{max-width:none!important;width:100%}
