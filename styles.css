@@ -538,3 +538,4 @@ main .work .work-quote{white-space:normal!important;margin:6px 0 0!important;fon
 @media(max-width:800px){main .work .work-intro{max-width:none;padding:16px 18px 16px 46px}main .work .work-intro::before{left:12px;font-size:42px}main .work .work-quote{font-size:16px!important}}
 main .work .work-intro{flex:0 1 460px!important;width:auto!important}
 main #services .section-heading>p{max-width:none!important;width:100%}
+main .neon-word{font:700 26px/1 "Times New Roman",Times,"Liberation Serif","Noto Serif",serif!important;letter-spacing:0}
