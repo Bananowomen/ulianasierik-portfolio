@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ulianasierik.com/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://ulianasierik.com/assets/portrait-cutout.webp</image:loc></image:image>
+    <image:image><image:loc>https://ulianasierik.com/assets/projects/lawvia-article.webp</image:loc></image:image>
+    <image:image><image:loc>https://ulianasierik.com/assets/projects/lawvia-consultation.webp</image:loc></image:image>
+  </url>
+</urlset>
