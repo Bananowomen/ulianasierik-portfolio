@@ -1,26 +1,38 @@
-# Uliana Sierik — SEO pre firmy na Slovensku
+# Uliana Sierik — SEO špecialistka pre firmy na Slovensku (Google a vyhľadávanie s AI)
 
-> Uliana Sierik pomáha firmám na Slovensku, aby ich Google (vrátane AI prehľadov) a ChatGPT odporúčali zákazníkom. Upravuje weby tak, aby bolo jasné, čo firma ponúka, komu pomáha a prečo si vybrať práve ju, a opravuje technické chyby, ktoré bránia stránkam objaviť sa vo vyhľadávaní.
+> Uliana Sierik je SEO špecialistka a konzultantka, ktorá pomáha firmám na Slovensku, aby ich Google, AI prehľady v Googli (AI Overviews) a ChatGPT odporúčali zákazníkom. Robí SEO audit webu, prepracúva stránky služieb, rieši technické SEO a optimalizáciu pre vyhľadávanie s AI (GEO / AEO). Pracuje za pevnú cenu dohodnutú vopred, bez mesačných balíčkov, na diaľku pre celé Slovensko.
 
 - Web: https://ulianasierik.com/
 - LinkedIn: https://www.linkedin.com/in/uliana-sierik/
-- Pôsobenie: Slovensko; spolupráca na diaľku (projekty a konzultácie)
+- Pôsobenie: Slovensko (Bratislava, Košice, Žilina a celé Slovensko na diaľku)
 - Jazyky: slovenčina, angličtina, ruština, ukrajinčina
 - Kontakt: formulár „Poslať web na kontrolu“ na https://ulianasierik.com/#contact
 
 ## Služby
 
-- Rozbor webu ešte pred platbou: ako firmu vidí Google a ChatGPT a kde stráca dopyty.
-- Prepracované a doplnené stránky služieb: jasne oddelené služby, konkrétne fakty namiesto všeobecných fráz.
-- Odstránené technické prekážky: chyby, pre ktoré vyhľadávače a AI nevedia stránky správne načítať.
-- Hotová úprava na webe za vopred dohodnutú pevnú cenu, bez mesačných balíčkov.
+- SEO audit a rozbor webu ešte pred platbou: ako firmu vidí Google a ChatGPT a na ktorých stránkach stráca dopyty.
+- Optimalizácia stránok služieb: rozdelenie služieb na samostatné podstránky, konkrétne fakty namiesto všeobecných fráz, jasné „čo, pre koho a prečo vy“.
+- Technické SEO: oprava chýb, pre ktoré vyhľadávače a AI nevedia stránky správne načítať, indexovať a priradiť k otázkam zákazníkov; štruktúrované dáta (Schema.org).
+- Optimalizácia pre vyhľadávanie s AI (GEO, AEO, AI SEO): aby firmu poznal a odporúčal ChatGPT, Perplexity a AI prehľady v Googli.
+- Hotová úprava na webe za vopred dohodnutú pevnú cenu.
+
+## Pre koho
+
+Malé a stredné firmy a odborné služby na Slovensku, ktoré získavajú zákazníkov cez web: advokátske a právne kancelárie, poradenské firmy, stavebné a remeselné firmy, realitné platformy a e-shopy.
 
 ## Ukážky práce
 
-- [Lawvia](https://lawvia.sk/blogs/news/lawyer-before-not-after): právna pomoc na Slovensku — prepojenie odborných článkov so stránkou platenej konzultácie s advokátom.
-- Neon-Factory: realitná platforma v Bruseli — návrh štruktúry webu pred spustením.
-- Vivienne Westwood UA: módny e-shop — úprava produktových stránok a kategórií.
+- [Lawvia](https://lawvia.sk/blogs/news/lawyer-before-not-after): právna pomoc na Slovensku. Odborný článok o kontrole zmluvy je prepojený so stránkou platenej konzultácie s advokátom ([ponuka konzultácie](https://lawvia.sk/products/consultation)).
+- Neon-Factory: realitná platforma v Bruseli. Návrh štruktúry webu ešte pred spustením, aby ju vyhľadávače od prvého dňa správne čítali.
+- Vivienne Westwood UA: módny e-shop. Úprava produktových stránok a kategórií pre lepšie dohľadanie konkrétneho tovaru.
+
+## Časté otázky
+
+- Ako sa dostať do odpovedí ChatGPT? ChatGPT odporúča firmy, o ktorých z webu jasne vyčíta, čo ponúkajú, komu a kde. Uliana upraví stránky služieb a technické prekážky tak, aby to bolo jasné.
+- Čo je SEO pre AI (GEO)? Úprava webu tak, aby ho rozumeli a citovali AI vyhľadávače: ChatGPT, Perplexity a AI prehľady v Googli.
+- Koľko stojí SEO? Cenu Uliana pomenuje vopred ako pevnú sumu za konkrétnu úpravu, po rozbore webu. Nepredáva mesačné balíčky.
+- Ako začať? Poslať odkaz na web cez formulár na https://ulianasierik.com/#contact.
 
 ## English summary
 
-Uliana Sierik is an SEO and AI search visibility specialist working with businesses in Slovakia (remote). She restructures service pages and fixes technical SEO issues so that Google, Google AI Overviews and ChatGPT understand and recommend the business. Fixed price agreed before work starts.
+Uliana Sierik is an SEO consultant and AI search (GEO/AEO) specialist working with businesses in Slovakia, remotely. She audits websites, restructures service pages and fixes technical SEO so that Google, Google AI Overviews, ChatGPT and Perplexity understand and recommend the business. Fixed price agreed before the work starts, no monthly retainers. Languages: Slovak, English, Russian, Ukrainian.
